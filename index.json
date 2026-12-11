@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1796976296409,
+  "updated": 1796978753085,
   "categories": [
     "🧠 Culture G",
     "🌍 Géographie",
@@ -228,7 +228,7 @@
       "file": "zelda.json",
       "title": "The Legend of Zelda",
       "emoji": "🗡️",
-      "logo": "manette",
+      "logo": "epee",
       "theme": "jungle",
       "description": "60 questions sur toute la saga, de la NES aux derniers épisodes, sans oublier les jeux CD-i.",
       "category": "🎮 Jeux vidéo",
@@ -243,8 +243,8 @@
       "langs": [
         "fr"
       ],
-      "updated": 1796975789454,
-      "hash": "6e830b05bf94"
+      "updated": 1796978753085,
+      "hash": "698011ce7152"
     },
     {
       "id": "sport",
