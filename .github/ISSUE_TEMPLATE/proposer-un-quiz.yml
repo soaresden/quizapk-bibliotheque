@@ -19,7 +19,7 @@ body:
     id: categorie
     attributes:
       label: Catégorie
-      options: ["🧠 Culture G", "🌍 Géographie", "🏛️ Histoire", "🔬 Sciences", "🦁 Nature", "🎬 Écrans", "⚽ Sport", "🧒 Enfants", "🎉 Fêtes", "🤿 Loisirs", "Autre"]
+      options: ["🧠 Culture G", "🌍 Géographie", "🏛️ Histoire", "🔬 Sciences", "🦁 Nature", "📖 Livres & sagas", "🎬 Écrans", "🎮 Jeux vidéo", "⚽ Sport", "🧒 Enfants", "🎉 Fêtes", "🤿 Loisirs", "Autre"]
     validations:
       required: true
   - type: textarea

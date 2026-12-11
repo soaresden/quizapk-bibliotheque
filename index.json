@@ -1,12 +1,13 @@
 {
   "format": 1,
-  "updated": 1796975789454,
+  "updated": 1796976296409,
   "categories": [
     "🧠 Culture G",
     "🌍 Géographie",
     "🏛️ Histoire",
     "🔬 Sciences",
     "🦁 Nature",
+    "📖 Livres & sagas",
     "🎬 Écrans",
     "🎮 Jeux vidéo",
     "⚽ Sport",
@@ -129,6 +130,29 @@
       ],
       "updated": 1796975789447,
       "hash": "b73246113326"
+    },
+    {
+      "id": "harry-potter",
+      "file": "harry-potter.json",
+      "title": "Harry Potter",
+      "emoji": "⚡",
+      "logo": "eclair",
+      "theme": "frissons",
+      "description": "60 questions sur le monde des sorciers : romans, films, Poudlard et ses secrets.",
+      "category": "📖 Livres & sagas",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796976296409,
+      "hash": "5cb082baa852"
     },
     {
       "id": "cinema-series",
