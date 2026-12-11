@@ -1,0 +1,318 @@
+{
+  "format": 1,
+  "updated": 1796975789454,
+  "categories": [
+    "🧠 Culture G",
+    "🌍 Géographie",
+    "🏛️ Histoire",
+    "🔬 Sciences",
+    "🦁 Nature",
+    "🎬 Écrans",
+    "🎮 Jeux vidéo",
+    "⚽ Sport",
+    "🧒 Enfants",
+    "🎉 Fêtes",
+    "🤿 Loisirs"
+  ],
+  "quizzes": [
+    {
+      "id": "culture-generale",
+      "file": "culture-generale.json",
+      "title": "Culture générale",
+      "emoji": "🧠",
+      "logo": "cerveau",
+      "theme": "plateau",
+      "description": "60 questions variées : langue, arts, littérature, sciences, gastronomie, inventions… du plus facile au plus corsé.",
+      "category": "🧠 Culture G",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789449,
+      "hash": "73fd630a2467"
+    },
+    {
+      "id": "geographie",
+      "file": "geographie.json",
+      "title": "Géographie du monde",
+      "emoji": "🌍",
+      "logo": "globe",
+      "theme": "classique",
+      "description": "60 questions sur les pays, capitales, fleuves et montagnes, du plus facile au plus corsé.",
+      "category": "🌍 Géographie",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789449,
+      "hash": "e250009bce4c"
+    },
+    {
+      "id": "histoire",
+      "file": "histoire.json",
+      "title": "Histoire",
+      "emoji": "🏛️",
+      "logo": "livre",
+      "theme": "classique",
+      "description": "60 questions de l’Antiquité au XXe siècle, en France et dans le monde, du plus facile au plus corsé.",
+      "category": "🏛️ Histoire",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789450,
+      "hash": "8799ad80e2b5"
+    },
+    {
+      "id": "sciences",
+      "file": "sciences.json",
+      "title": "Sciences et espace",
+      "emoji": "🔬",
+      "logo": "eprouvette",
+      "theme": "espace",
+      "description": "60 questions sur le corps humain, la chimie, la physique et l’espace, du plus facile au plus corsé.",
+      "category": "🔬 Sciences",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789453,
+      "hash": "18c3d1efa50f"
+    },
+    {
+      "id": "animaux",
+      "file": "animaux.json",
+      "title": "Le monde animal",
+      "emoji": "🦁",
+      "logo": "patte",
+      "theme": "jungle",
+      "description": "60 questions sur les mammifères, les oiseaux, les insectes et la vie marine, des classiques aux curiosités.",
+      "category": "🦁 Nature",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789447,
+      "hash": "b73246113326"
+    },
+    {
+      "id": "cinema-series",
+      "file": "cinema-series.json",
+      "title": "Cinéma et séries",
+      "emoji": "🎬",
+      "logo": "clap",
+      "theme": "neon",
+      "description": "60 questions sur les films, les séries, les dessins animés et les sagas cultes, du pop-corn à l’Oscar.",
+      "category": "🎬 Écrans",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789448,
+      "hash": "d1577e3bbd97"
+    },
+    {
+      "id": "gta",
+      "file": "gta.json",
+      "title": "Grand Theft Auto",
+      "emoji": "🚗",
+      "logo": "manette",
+      "theme": "neon",
+      "description": "60 questions sur toute la saga, du GTA de 1997 et ses extensions londoniennes à GTA V.",
+      "category": "🎮 Jeux vidéo",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789450,
+      "hash": "305c43de6517"
+    },
+    {
+      "id": "metal-gear",
+      "file": "metal-gear.json",
+      "title": "Metal Gear",
+      "emoji": "📦",
+      "logo": "manette",
+      "theme": "neon",
+      "description": "60 questions d’infiltration sur la saga de Hideo Kojima, du MSX à The Phantom Pain.",
+      "category": "🎮 Jeux vidéo",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789451,
+      "hash": "4b69d4f25f1e"
+    },
+    {
+      "id": "zelda",
+      "file": "zelda.json",
+      "title": "The Legend of Zelda",
+      "emoji": "🗡️",
+      "logo": "manette",
+      "theme": "jungle",
+      "description": "60 questions sur toute la saga, de la NES aux derniers épisodes, sans oublier les jeux CD-i.",
+      "category": "🎮 Jeux vidéo",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789454,
+      "hash": "6e830b05bf94"
+    },
+    {
+      "id": "sport",
+      "file": "sport.json",
+      "title": "Sport",
+      "emoji": "⚽",
+      "logo": "ballon",
+      "theme": "stade",
+      "description": "60 questions sur les règles, les Jeux olympiques et les grandes compétitions, du plus facile au plus corsé.",
+      "category": "⚽ Sport",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789453,
+      "hash": "7dfeb3d32dfb"
+    },
+    {
+      "id": "enfants",
+      "file": "enfants.json",
+      "title": "Spécial enfants",
+      "emoji": "🧒",
+      "logo": "etoile",
+      "theme": "bonbons",
+      "description": "60 questions pour les 6–11 ans : animaux, couleurs, corps, contes, nature et monde, des plus petits aux plus grands.",
+      "category": "🧒 Enfants",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789449,
+      "hash": "0c63991a406e"
+    },
+    {
+      "id": "noel",
+      "file": "noel.json",
+      "title": "Spécial Noël",
+      "emoji": "🎄",
+      "logo": "cadeau",
+      "theme": "hiver",
+      "description": "60 questions sur les traditions, la gastronomie, les contes et l’histoire de Noël, en France et dans le monde.",
+      "category": "🎉 Fêtes",
+      "author": "QuizApk",
+      "questions": 60,
+      "levels": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975789452,
+      "hash": "7c9dcc1a34b4"
+    },
+    {
+      "id": "plongee-exemple",
+      "file": "plongee.json",
+      "title": "Quiz Plongée",
+      "emoji": "🤿",
+      "logo": "",
+      "theme": "ocean",
+      "description": "120 questions de plongée, du baptême au N3 (FFESSM) : signes, matériel, physique, physiologie, sécurité.",
+      "category": "🤿 Loisirs",
+      "author": "QuizApk",
+      "questions": 120,
+      "levels": [
+        29,
+        42,
+        30,
+        19
+      ],
+      "langs": [
+        "fr"
+      ],
+      "updated": 1796975392110,
+      "hash": "abea1316168d"
+    }
+  ]
+}

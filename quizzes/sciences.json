@@ -1,0 +1,740 @@
+{
+  "format": 1,
+  "id": "sciences",
+  "title": "Sciences et espace",
+  "emoji": "🔬",
+  "description": "60 questions sur le corps humain, la chimie, la physique et l’espace, du plus facile au plus corsé.",
+  "theme": "espace",
+  "timeLimit": 20,
+  "levelIcons": [
+    "💡",
+    "🧪",
+    "🧬",
+    "🔭"
+  ],
+  "logo": "eprouvette",
+  "music": "auto",
+  "lang": "fr",
+  "questions": [
+    {
+      "d": 1,
+      "q": "Quelle planète est la plus proche du Soleil ?",
+      "c": [
+        "Mercure",
+        "Vénus",
+        "Mars",
+        "la Terre"
+      ],
+      "a": 0,
+      "e": "Mercure fait le tour du Soleil en seulement 88 jours."
+    },
+    {
+      "d": 1,
+      "q": "Quel gaz les plantes rejettent-elles grâce à la photosynthèse ?",
+      "c": [
+        "L’oxygène",
+        "L’hélium",
+        "L’hydrogène",
+        "Le méthane"
+      ],
+      "a": 0,
+      "e": "Avec la lumière, les plantes transforment l’eau et le CO₂ en sucres et libèrent de l’oxygène."
+    },
+    {
+      "d": 1,
+      "q": "À quelle température l’eau pure bout-elle au niveau de la mer ?",
+      "c": [
+        "100 °C",
+        "80 °C",
+        "120 °C",
+        "150 °C"
+      ],
+      "a": 0,
+      "e": "En altitude, la pression baisse et l’eau bout plus tôt : vers 85 °C au sommet du mont Blanc."
+    },
+    {
+      "d": 1,
+      "q": "Quel organe pompe le sang dans tout le corps ?",
+      "c": [
+        "Le cœur",
+        "Le foie",
+        "Les poumons",
+        "L’estomac"
+      ],
+      "a": 0,
+      "e": "Le cœur bat environ 100 000 fois par jour, sans jamais prendre de vacances !"
+    },
+    {
+      "d": 1,
+      "q": "Comment s’appelle le satellite naturel de la Terre ?",
+      "c": [
+        "La Lune",
+        "Phobos",
+        "Titan",
+        "Europe"
+      ],
+      "a": 0,
+      "e": "La Lune nous montre toujours la même face, car elle tourne sur elle-même au même rythme qu’autour de nous."
+    },
+    {
+      "d": 1,
+      "q": "Quelle est la formule chimique de l’eau ?",
+      "c": [
+        "H₂O",
+        "CO₂",
+        "O₂",
+        "NaCl"
+      ],
+      "a": 0,
+      "e": "Deux atomes d’hydrogène et un atome d’oxygène : voilà une molécule d’eau."
+    },
+    {
+      "d": 1,
+      "q": "Quelle est la plus grande planète du Système solaire ?",
+      "c": [
+        "Jupiter",
+        "Saturne",
+        "Neptune",
+        "la Terre"
+      ],
+      "a": 0,
+      "e": "Jupiter est si grande qu’on pourrait y caser plus de 1 000 Terres."
+    },
+    {
+      "d": 1,
+      "q": "Combien de planètes compte le Système solaire ?",
+      "c": [
+        "8",
+        "9",
+        "7",
+        "10"
+      ],
+      "a": 0,
+      "e": "Depuis 2006, Pluton n’est plus une planète mais une « planète naine »."
+    },
+    {
+      "d": 1,
+      "q": "Quelle est l’étoile la plus proche de la Terre ?",
+      "c": [
+        "Le Soleil",
+        "Proxima du Centaure",
+        "Sirius",
+        "L’étoile Polaire"
+      ],
+      "a": 0,
+      "e": "Eh oui, le Soleil est une étoile ! Sa lumière met environ 8 minutes à nous parvenir."
+    },
+    {
+      "d": 1,
+      "q": "Quelle planète est surnommée « la planète rouge » ?",
+      "c": [
+        "Mars",
+        "Jupiter",
+        "Vénus",
+        "Mercure"
+      ],
+      "a": 0,
+      "e": "Son sol est riche en oxyde de fer, autrement dit… de la rouille !"
+    },
+    {
+      "d": 1,
+      "q": "À quelle température l’eau pure gèle-t-elle ?",
+      "c": [
+        "0 °C",
+        "-10 °C",
+        "10 °C",
+        "-30 °C"
+      ],
+      "a": 0,
+      "e": "L’eau salée gèle plus bas : c’est pour ça qu’on sale les routes en hiver."
+    },
+    {
+      "d": 1,
+      "q": "Qui a été le premier homme à marcher sur la Lune ?",
+      "c": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Youri Gagarine",
+        "Thomas Pesquet"
+      ],
+      "a": 0,
+      "e": "C’était en juillet 1969, lors de la mission Apollo 11. Buzz Aldrin l’a suivi quelques minutes après."
+    },
+    {
+      "d": 1,
+      "q": "Lequel de ces matériaux est attiré par un aimant ?",
+      "c": [
+        "Le fer",
+        "Le bois",
+        "Le plastique",
+        "Le verre"
+      ],
+      "a": 0,
+      "e": "Le fer, le nickel et le cobalt sont attirés par les aimants."
+    },
+    {
+      "d": 1,
+      "q": "Combien de jours la Terre met-elle environ pour faire le tour du Soleil ?",
+      "c": [
+        "365 jours",
+        "30 jours",
+        "100 jours",
+        "1 000 jours"
+      ],
+      "a": 0,
+      "e": "Le quart de jour en plus chaque année explique les années bissextiles de 366 jours."
+    },
+    {
+      "d": 1,
+      "q": "Quels organes nous permettent de respirer ?",
+      "c": [
+        "Les poumons",
+        "Les reins",
+        "Le foie",
+        "L’estomac"
+      ],
+      "a": 0,
+      "e": "Les poumons font passer l’oxygène de l’air dans le sang."
+    },
+    {
+      "d": 2,
+      "q": "Combien d’os compte le squelette d’un adulte ?",
+      "c": [
+        "206",
+        "150",
+        "312",
+        "98"
+      ],
+      "a": 0,
+      "e": "Un bébé en a environ 300 : certains se soudent en grandissant."
+    },
+    {
+      "d": 2,
+      "q": "Quel est le symbole chimique de l’or ?",
+      "c": [
+        "Au",
+        "Or",
+        "Ag",
+        "Go"
+      ],
+      "a": 0,
+      "e": "Au vient du latin aurum. Ag, c’est l’argent (argentum)."
+    },
+    {
+      "d": 2,
+      "q": "Quel savant a formulé la théorie de la relativité ?",
+      "c": [
+        "Albert Einstein",
+        "Isaac Newton",
+        "Marie Curie",
+        "Galilée"
+      ],
+      "a": 0,
+      "e": "Einstein a publié la relativité restreinte en 1905, puis la relativité générale en 1915."
+    },
+    {
+      "d": 2,
+      "q": "Quel est le plus grand organe du corps humain ?",
+      "c": [
+        "La peau",
+        "Le foie",
+        "Le cerveau",
+        "Le cœur"
+      ],
+      "a": 0,
+      "e": "Chez un adulte, la peau pèse plusieurs kilos et couvre près de 2 m²."
+    },
+    {
+      "d": 2,
+      "q": "Quel gaz compose environ 78 % de l’air que l’on respire ?",
+      "c": [
+        "L’azote",
+        "L’oxygène",
+        "Le dioxyde de carbone",
+        "L’hélium"
+      ],
+      "a": 0,
+      "e": "L’oxygène ne représente qu’environ 21 % de l’air."
+    },
+    {
+      "d": 2,
+      "q": "Quelle planète possède les anneaux les plus spectaculaires ?",
+      "c": [
+        "Saturne",
+        "Jupiter",
+        "Mars",
+        "Vénus"
+      ],
+      "a": 0,
+      "e": "Jupiter, Uranus et Neptune ont aussi des anneaux, mais bien plus discrets."
+    },
+    {
+      "d": 2,
+      "q": "Qui a découvert la pénicilline, le premier antibiotique ?",
+      "c": [
+        "Alexander Fleming",
+        "Louis Pasteur",
+        "Marie Curie",
+        "Robert Koch"
+      ],
+      "a": 0,
+      "e": "En 1928, Fleming remarque qu’une moisissure tue les bactéries de ses boîtes de culture."
+    },
+    {
+      "d": 2,
+      "q": "Quelle est la vitesse de la lumière dans le vide, environ ?",
+      "c": [
+        "300 000 km/s",
+        "300 km/s",
+        "30 000 km/s",
+        "3 millions de km/s"
+      ],
+      "a": 0,
+      "e": "À cette vitesse, on ferait plus de 7 fois le tour de la Terre en une seconde."
+    },
+    {
+      "d": 2,
+      "q": "Quel métal est liquide à température ambiante ?",
+      "c": [
+        "Le mercure",
+        "Le plomb",
+        "L’étain",
+        "L’aluminium"
+      ],
+      "a": 0,
+      "e": "Le mercure ne gèle qu’à -39 °C : on l’utilisait autrefois dans les thermomètres."
+    },
+    {
+      "d": 2,
+      "q": "Quelle partie de l’œil lui donne sa couleur ?",
+      "c": [
+        "L’iris",
+        "La pupille",
+        "La rétine",
+        "La cornée"
+      ],
+      "a": 0,
+      "e": "L’iris agit comme un diaphragme : il règle la taille de la pupille selon la lumière."
+    },
+    {
+      "d": 2,
+      "q": "Qui a été le premier humain à voyager dans l’espace ?",
+      "c": [
+        "Youri Gagarine",
+        "Neil Armstrong",
+        "John Glenn",
+        "Alexeï Leonov"
+      ],
+      "a": 0,
+      "e": "Le 12 avril 1961, le Soviétique a fait le tour de la Terre en 108 minutes."
+    },
+    {
+      "d": 2,
+      "q": "Quel groupe sanguin est dit « donneur universel » ?",
+      "c": [
+        "O négatif",
+        "AB positif",
+        "A positif",
+        "B négatif"
+      ],
+      "a": 0,
+      "e": "Ses globules rouges n’ont ni antigène A, ni B, ni Rhésus : ils conviennent à tout le monde."
+    },
+    {
+      "d": 2,
+      "q": "Qui a mis au point le premier vaccin contre la rage ?",
+      "c": [
+        "Louis Pasteur",
+        "Edward Jenner",
+        "Robert Koch",
+        "Claude Bernard"
+      ],
+      "a": 0,
+      "e": "En 1885, Pasteur sauve le jeune Joseph Meister, mordu par un chien enragé."
+    },
+    {
+      "d": 2,
+      "q": "Quel est le pH de l’eau pure à 25 °C ?",
+      "c": [
+        "7",
+        "0",
+        "14",
+        "10"
+      ],
+      "a": 0,
+      "e": "Un pH de 7 est neutre : en dessous c’est acide, au-dessus c’est basique."
+    },
+    {
+      "d": 2,
+      "q": "Comment s’appelle la galaxie où se trouve le Système solaire ?",
+      "c": [
+        "La Voie lactée",
+        "Andromède",
+        "Le Grand Nuage de Magellan",
+        "La galaxie du Triangle"
+      ],
+      "a": 0,
+      "e": "Par une nuit bien noire, on voit la Voie lactée comme une traînée laiteuse dans le ciel."
+    },
+    {
+      "d": 3,
+      "q": "Combien de chromosomes contient une cellule humaine (hors ovules et spermatozoïdes) ?",
+      "c": [
+        "46",
+        "23",
+        "48",
+        "64"
+      ],
+      "a": 0,
+      "e": "Ils vont par 23 paires, dont une paire de chromosomes sexuels (XX ou XY)."
+    },
+    {
+      "d": 3,
+      "q": "Quel est l’élément chimique le plus abondant dans l’Univers ?",
+      "c": [
+        "L’hydrogène",
+        "L’hélium",
+        "L’oxygène",
+        "Le carbone"
+      ],
+      "a": 0,
+      "e": "L’hydrogène est le carburant des étoiles, qui le transforment en hélium."
+    },
+    {
+      "d": 3,
+      "q": "Qui a inventé la pile électrique en 1800 ?",
+      "c": [
+        "Alessandro Volta",
+        "André-Marie Ampère",
+        "Michael Faraday",
+        "Thomas Edison"
+      ],
+      "a": 0,
+      "e": "Le volt, unité de tension électrique, porte son nom."
+    },
+    {
+      "d": 3,
+      "q": "Qui a été la première personne à recevoir deux prix Nobel ?",
+      "c": [
+        "Marie Curie",
+        "Albert Einstein",
+        "Pierre Curie",
+        "Niels Bohr"
+      ],
+      "a": 0,
+      "e": "Nobel de physique en 1903, puis de chimie en 1911 : un doublé historique !"
+    },
+    {
+      "d": 3,
+      "q": "Quel est le symbole chimique du potassium ?",
+      "c": [
+        "K",
+        "P",
+        "Po",
+        "Pt"
+      ],
+      "a": 0,
+      "e": "K vient de kalium, le nom latin du potassium. P, c’est le phosphore."
+    },
+    {
+      "d": 3,
+      "q": "Quel est l’os le plus long du corps humain ?",
+      "c": [
+        "Le fémur",
+        "Le tibia",
+        "L’humérus",
+        "Le péroné"
+      ],
+      "a": 0,
+      "e": "Le fémur, l’os de la cuisse, mesure environ le quart de la taille d’une personne."
+    },
+    {
+      "d": 3,
+      "q": "Quel est le plus petit os du corps humain ?",
+      "c": [
+        "L’étrier",
+        "Le marteau",
+        "L’enclume",
+        "Le coccyx"
+      ],
+      "a": 0,
+      "e": "Niché dans l’oreille moyenne, l’étrier mesure environ 3 mm."
+    },
+    {
+      "d": 3,
+      "q": "Combien de temps la lumière du Soleil met-elle pour atteindre la Terre ?",
+      "c": [
+        "Environ 8 minutes",
+        "Environ 8 secondes",
+        "Environ 1 heure",
+        "Environ 1 jour"
+      ],
+      "a": 0,
+      "e": "Quand on regarde le Soleil (avec protection !), on le voit tel qu’il était il y a 8 minutes."
+    },
+    {
+      "d": 3,
+      "q": "Quel chimiste a créé le tableau périodique des éléments ?",
+      "c": [
+        "Dmitri Mendeleïev",
+        "Antoine Lavoisier",
+        "John Dalton",
+        "Niels Bohr"
+      ],
+      "a": 0,
+      "e": "En 1869, il laisse même des cases vides pour des éléments pas encore découverts."
+    },
+    {
+      "d": 3,
+      "q": "Quelle unité mesure la résistance électrique ?",
+      "c": [
+        "L’ohm",
+        "Le volt",
+        "L’ampère",
+        "Le watt"
+      ],
+      "a": 0,
+      "e": "Elle doit son nom au physicien allemand Georg Ohm."
+    },
+    {
+      "d": 3,
+      "q": "Quelle est la planète la plus chaude du Système solaire ?",
+      "c": [
+        "Vénus",
+        "Mercure",
+        "Mars",
+        "Jupiter"
+      ],
+      "a": 0,
+      "e": "Son épaisse atmosphère de CO₂ crée un effet de serre extrême : environ 460 °C au sol."
+    },
+    {
+      "d": 3,
+      "q": "Quel organe produit l’insuline ?",
+      "c": [
+        "Le pancréas",
+        "Le foie",
+        "La rate",
+        "La thyroïde"
+      ],
+      "a": 0,
+      "e": "L’insuline fait baisser le taux de sucre dans le sang."
+    },
+    {
+      "d": 3,
+      "q": "Quel gaz donne leur couleur rouge-orangé aux enseignes lumineuses ?",
+      "c": [
+        "Le néon",
+        "L’argon",
+        "Le krypton",
+        "Le xénon"
+      ],
+      "a": 0,
+      "e": "On dit « néon » pour toutes les enseignes, mais d’autres gaz donnent d’autres couleurs."
+    },
+    {
+      "d": 3,
+      "q": "Quel savant grec a découvert la poussée des corps plongés dans un liquide ?",
+      "c": [
+        "Archimède",
+        "Pythagore",
+        "Euclide",
+        "Aristote"
+      ],
+      "a": 0,
+      "e": "La légende dit qu’il l’a compris dans son bain, en criant « Eurêka ! »."
+    },
+    {
+      "d": 3,
+      "q": "Quelle est la plus grande lune de Saturne ?",
+      "c": [
+        "Titan",
+        "Encelade",
+        "Io",
+        "Ganymède"
+      ],
+      "a": 0,
+      "e": "Titan est la seule lune du Système solaire dotée d’une atmosphère épaisse."
+    },
+    {
+      "d": 4,
+      "q": "Quelle est la plus grande lune du Système solaire ?",
+      "c": [
+        "Ganymède",
+        "Titan",
+        "Callisto",
+        "Io"
+      ],
+      "a": 0,
+      "e": "Cette lune de Jupiter est même plus grande que la planète Mercure."
+    },
+    {
+      "d": 4,
+      "q": "Quel élément chimique a pour symbole W ?",
+      "c": [
+        "Le tungstène",
+        "Le vanadium",
+        "Le xénon",
+        "Le tellure"
+      ],
+      "a": 0,
+      "e": "W vient de son autre nom, le wolfram. Il a le point de fusion le plus élevé des métaux."
+    },
+    {
+      "d": 4,
+      "q": "Quel astronome a montré que les planètes suivent des orbites elliptiques ?",
+      "c": [
+        "Johannes Kepler",
+        "Nicolas Copernic",
+        "Tycho Brahe",
+        "Galilée"
+      ],
+      "a": 0,
+      "e": "Ses trois lois, publiées au début du XVIIᵉ siècle, décrivent le mouvement des planètes."
+    },
+    {
+      "d": 4,
+      "q": "Combien de paires de côtes possède habituellement un être humain ?",
+      "c": [
+        "12",
+        "10",
+        "14",
+        "8"
+      ],
+      "a": 0,
+      "e": "Les deux dernières paires sont dites « flottantes » : elles ne rejoignent pas le sternum."
+    },
+    {
+      "d": 4,
+      "q": "Qui a découvert la radioactivité en 1896 ?",
+      "c": [
+        "Henri Becquerel",
+        "Marie Curie",
+        "Ernest Rutherford",
+        "Wilhelm Röntgen"
+      ],
+      "a": 0,
+      "e": "Il a remarqué que des sels d’uranium impressionnaient une plaque photo dans le noir."
+    },
+    {
+      "d": 4,
+      "q": "Quelle protéine transporte l’oxygène dans le sang ?",
+      "c": [
+        "L’hémoglobine",
+        "L’insuline",
+        "La kératine",
+        "Le collagène"
+      ],
+      "a": 0,
+      "e": "Elle contient du fer, ce qui donne au sang sa couleur rouge."
+    },
+    {
+      "d": 4,
+      "q": "Quelle sonde a été le premier objet humain à atteindre l’espace interstellaire ?",
+      "c": [
+        "Voyager 1",
+        "Pioneer 10",
+        "New Horizons",
+        "Voyager 2"
+      ],
+      "a": 0,
+      "e": "Lancée en 1977, elle a franchi la limite de l’influence du Soleil en 2012."
+    },
+    {
+      "d": 4,
+      "q": "Quel gaz domine l’atmosphère de Mars ?",
+      "c": [
+        "Le dioxyde de carbone",
+        "L’azote",
+        "L’argon",
+        "Le méthane"
+      ],
+      "a": 0,
+      "e": "Il représente environ 95 % de l’atmosphère martienne, plus de cent fois moins dense que la nôtre."
+    },
+    {
+      "d": 4,
+      "q": "Quel savant français a donné son nom à l’unité de pression ?",
+      "c": [
+        "Blaise Pascal",
+        "René Descartes",
+        "Pierre de Fermat",
+        "André-Marie Ampère"
+      ],
+      "a": 0,
+      "e": "Pascal a aussi inventé l’une des premières machines à calculer, la Pascaline."
+    },
+    {
+      "d": 4,
+      "q": "Quelle est l’étoile la plus brillante du ciel nocturne ?",
+      "c": [
+        "Sirius",
+        "Véga",
+        "Bételgeuse",
+        "L’étoile Polaire"
+      ],
+      "a": 0,
+      "e": "Sirius brille fort car elle est proche : environ 8,6 années-lumière."
+    },
+    {
+      "d": 4,
+      "q": "Quelle partie du cerveau coordonne l’équilibre et les mouvements ?",
+      "c": [
+        "Le cervelet",
+        "L’hippocampe",
+        "L’hypothalamus",
+        "Le bulbe rachidien"
+      ],
+      "a": 0,
+      "e": "Situé à l’arrière du crâne, le cervelet affine nos gestes et notre posture."
+    },
+    {
+      "d": 4,
+      "q": "Quel chimiste français a énoncé la loi de conservation de la masse ?",
+      "c": [
+        "Antoine Lavoisier",
+        "Louis Pasteur",
+        "Joseph Gay-Lussac",
+        "Claude Berthollet"
+      ],
+      "a": 0,
+      "e": "On la résume souvent par « Rien ne se perd, rien ne se crée, tout se transforme »."
+    },
+    {
+      "d": 4,
+      "q": "Quel élément de la cellule produit l’essentiel de son énergie ?",
+      "c": [
+        "La mitochondrie",
+        "Le ribosome",
+        "Le noyau",
+        "L’appareil de Golgi"
+      ],
+      "a": 0,
+      "e": "Les mitochondries ont leur propre ADN, que l’on hérite de sa mère."
+    },
+    {
+      "d": 4,
+      "q": "En quelle année Spoutnik 1, premier satellite artificiel, a-t-il été lancé ?",
+      "c": [
+        "1957",
+        "1961",
+        "1969",
+        "1949"
+      ],
+      "a": 0,
+      "e": "Le 4 octobre 1957, l’URSS ouvre l’ère spatiale avec cette sphère qui émet des « bips »."
+    },
+    {
+      "d": 4,
+      "q": "Qui a inventé le paratonnerre ?",
+      "c": [
+        "Benjamin Franklin",
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Michael Faraday"
+      ],
+      "a": 0,
+      "e": "Au XVIIIᵉ siècle, Franklin a montré que la foudre est un phénomène électrique."
+    }
+  ]
+}

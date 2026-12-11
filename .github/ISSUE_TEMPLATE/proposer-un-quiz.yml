@@ -1,0 +1,38 @@
+name: 💡 Proposer un quiz
+description: Propose ton quiz pour la bibliothèque QuizApk
+title: "💡 Quiz : "
+labels: ["proposition"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! 🎉 Joins le fichier `.json` de ton quiz (enregistré depuis l'appli : 📚 Biblio → 💡 Proposer).
+        Il sera relu avant d'être publié.
+  - type: input
+    id: titre
+    attributes:
+      label: Titre du quiz
+      placeholder: "ex. Les dinosaures"
+    validations:
+      required: true
+  - type: dropdown
+    id: categorie
+    attributes:
+      label: Catégorie
+      options: ["🧠 Culture G", "🌍 Géographie", "🏛️ Histoire", "🔬 Sciences", "🦁 Nature", "🎬 Écrans", "⚽ Sport", "🧒 Enfants", "🎉 Fêtes", "🤿 Loisirs", "Autre"]
+    validations:
+      required: true
+  - type: textarea
+    id: fichier
+    attributes:
+      label: Fichier du quiz
+      description: Glisse ici le fichier .json (ou un .zip qui le contient).
+    validations:
+      required: true
+  - type: checkboxes
+    id: auteur
+    attributes:
+      label: Questions originales
+      options:
+        - label: J'ai écrit ces questions moi-même (elles ne sont pas recopiées d'un jeu, d'un livre ou d'un site) et j'accepte qu'elles soient publiées dans la bibliothèque.
+          required: true

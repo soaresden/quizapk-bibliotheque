@@ -1,0 +1,740 @@
+{
+  "format": 1,
+  "id": "gta",
+  "title": "Grand Theft Auto",
+  "emoji": "🚗",
+  "description": "60 questions sur toute la saga, du GTA de 1997 et ses extensions londoniennes à GTA V.",
+  "theme": "neon",
+  "timeLimit": 20,
+  "levelIcons": [
+    "⭐",
+    "⭐⭐",
+    "⭐⭐⭐",
+    "🚁"
+  ],
+  "logo": "manette",
+  "music": "auto",
+  "lang": "fr",
+  "questions": [
+    {
+      "d": 1,
+      "q": "Dans quelle ville se déroule GTA V ?",
+      "c": [
+        "Los Santos",
+        "Liberty City",
+        "Vice City",
+        "San Fierro"
+      ],
+      "a": 0,
+      "e": "Los Santos est une version fictive de Los Angeles, avec ses collines, ses plages et ses studios de cinéma."
+    },
+    {
+      "d": 1,
+      "q": "Quel studio édite la série Grand Theft Auto ?",
+      "c": [
+        "Rockstar Games",
+        "Ubisoft",
+        "Electronic Arts",
+        "Activision"
+      ],
+      "a": 0,
+      "e": "Le premier GTA était édité par BMG Interactive ; Rockstar Games, fondé en 1998, a repris la série. Rockstar North la développe."
+    },
+    {
+      "d": 1,
+      "q": "Qui est le héros de GTA IV ?",
+      "c": [
+        "Niko Bellic",
+        "Tommy Vercetti",
+        "Carl Johnson",
+        "Toni Cipriani"
+      ],
+      "a": 0,
+      "e": "Niko Bellic, ancien soldat d’Europe de l’Est, débarque à Liberty City pour vivre le « rêve américain »."
+    },
+    {
+      "d": 1,
+      "q": "Combien de protagonistes peut-on incarner dans le mode histoire de GTA V ?",
+      "c": [
+        "Trois",
+        "Un",
+        "Deux",
+        "Quatre"
+      ],
+      "a": 0,
+      "e": "Michael, Franklin et Trevor : GTA V permet de passer de l’un à l’autre à tout moment, une première dans la série."
+    },
+    {
+      "d": 1,
+      "q": "De quelle ville réelle Vice City s’inspire-t-elle ?",
+      "c": [
+        "Miami",
+        "Los Angeles",
+        "La Nouvelle-Orléans",
+        "Houston"
+      ],
+      "a": 0,
+      "e": "Palmiers, néons et art déco : Vice City est une parodie du Miami des années 1980."
+    },
+    {
+      "d": 1,
+      "q": "De quelle ville réelle Liberty City s’inspire-t-elle ?",
+      "c": [
+        "New York",
+        "Chicago",
+        "Boston",
+        "Philadelphie"
+      ],
+      "a": 0,
+      "e": "Liberty City reprend New York : ses quartiers, ses ponts et même sa statue, rebaptisée Statue of Happiness dans GTA IV."
+    },
+    {
+      "d": 1,
+      "q": "Que mesurent les étoiles affichées en haut de l’écran dans GTA ?",
+      "c": [
+        "Le niveau de recherche",
+        "Le score du joueur",
+        "La réputation du gang",
+        "La vitesse du véhicule"
+      ],
+      "a": 0,
+      "e": "Plus il y a d’étoiles, plus la police (puis l’armée !) s’acharne. Les semer est tout un art."
+    },
+    {
+      "d": 1,
+      "q": "Quel est le surnom de Carl Johnson, le héros de San Andreas ?",
+      "c": [
+        "CJ",
+        "Sweet",
+        "Big Smoke",
+        "Ryder"
+      ],
+      "a": 0,
+      "e": "CJ, ce sont ses initiales. Sweet est son grand frère, Big Smoke et Ryder ses amis de Grove Street."
+    },
+    {
+      "d": 1,
+      "q": "Quel épisode a fait passer la série en 3D ?",
+      "c": [
+        "GTA III",
+        "GTA 2",
+        "Vice City",
+        "GTA IV"
+      ],
+      "a": 0,
+      "e": "Sorti en 2001 sur PS2, GTA III abandonne la vue de dessus et popularise le monde ouvert en 3D."
+    },
+    {
+      "d": 1,
+      "q": "Quel est le prénom de Vercetti, le héros de Vice City ?",
+      "c": [
+        "Tommy",
+        "Tony",
+        "Vic",
+        "Lance"
+      ],
+      "a": 0,
+      "e": "Tommy Vercetti ! Toni est le héros de Liberty City Stories, Vic et Lance Vance sont deux frères de Vice City."
+    },
+    {
+      "d": 1,
+      "q": "Que désigne l’expression « grand theft auto » en droit américain ?",
+      "c": [
+        "Le vol de véhicule",
+        "Le vol à main armée",
+        "La fraude à l’assurance",
+        "L’excès de vitesse"
+      ],
+      "a": 0,
+      "e": "C’est le terme juridique américain pour le vol de voiture. Tout un programme !"
+    },
+    {
+      "d": 1,
+      "q": "Quel quartier de Los Santos parodie Hollywood ?",
+      "c": [
+        "Vinewood",
+        "Vespucci",
+        "Rockford Hills",
+        "Del Perro"
+      ],
+      "a": 0,
+      "e": "Vinewood a ses studios, ses stars et ses grandes lettres blanches sur la colline, comme Hollywood."
+    },
+    {
+      "d": 1,
+      "q": "Quelle est la couleur du gang de Grove Street, celui de CJ ?",
+      "c": [
+        "Vert",
+        "Violet",
+        "Rouge",
+        "Bleu"
+      ],
+      "a": 0,
+      "e": "Les Grove Street Families portent le vert. Leurs ennemis jurés, les Ballas, portent le violet."
+    },
+    {
+      "d": 1,
+      "q": "En quelle année GTA V est-il sorti ?",
+      "c": [
+        "2013",
+        "2010",
+        "2015",
+        "2008"
+      ],
+      "a": 0,
+      "e": "GTA V est sorti en septembre 2013 sur PS3 et Xbox 360, puis a été réédité sur plusieurs générations de consoles."
+    },
+    {
+      "d": 1,
+      "q": "Laquelle de ces villes n’est PAS dans l’État de San Andreas (jeu de 2004) ?",
+      "c": [
+        "Vice City",
+        "Los Santos",
+        "San Fierro",
+        "Las Venturas"
+      ],
+      "a": 0,
+      "e": "San Andreas compte trois villes : Los Santos, San Fierro et Las Venturas. Vice City est en Floride… version GTA."
+    },
+    {
+      "d": 2,
+      "q": "San Fierro, dans GTA San Andreas, est la version fictive de quelle ville ?",
+      "c": [
+        "San Francisco",
+        "Seattle",
+        "San Diego",
+        "Sacramento"
+      ],
+      "a": 0,
+      "e": "Collines, tramways et grand pont suspendu : San Fierro, c’est San Francisco façon Rockstar."
+    },
+    {
+      "d": 2,
+      "q": "Las Venturas, dans GTA San Andreas, parodie quelle ville ?",
+      "c": [
+        "Las Vegas",
+        "Reno",
+        "Phoenix",
+        "Albuquerque"
+      ],
+      "a": 0,
+      "e": "Las Venturas et ses casinos dans le désert parodient Las Vegas. CJ y monte même un gros coup dans un casino."
+    },
+    {
+      "d": 2,
+      "q": "Quelle est la particularité de Claude, le héros de GTA III ?",
+      "c": [
+        "Il ne parle jamais",
+        "Il est amnésique",
+        "Il est aveugle",
+        "Il est policier"
+      ],
+      "a": 0,
+      "e": "Claude est muet tout au long de GTA III. On le revoit, toujours silencieux, dans San Andreas."
+    },
+    {
+      "d": 2,
+      "q": "Quel protagoniste de GTA V vit caché sous protection des témoins ?",
+      "c": [
+        "Michael",
+        "Franklin",
+        "Trevor",
+        "Lester"
+      ],
+      "a": 0,
+      "e": "Après un « faux décès » arrangé avec le FIB, Michael vit dans le luxe à Rockford Hills sous un nouveau nom."
+    },
+    {
+      "d": 2,
+      "q": "Comment s’appelle le rottweiler de Lamar, dont Franklin s’occupe dans GTA V ?",
+      "c": [
+        "Chop",
+        "Rex",
+        "Max",
+        "Tyson"
+      ],
+      "a": 0,
+      "e": "Chop est un vrai coéquipier : il accompagne Franklin dans certaines missions et peut même flairer des pistes."
+    },
+    {
+      "d": 2,
+      "q": "Comment s’appelle le cousin de Niko Bellic qui l’accueille à Liberty City ?",
+      "c": [
+        "Roman",
+        "Dimitri",
+        "Brucie",
+        "Mikhail"
+      ],
+      "a": 0,
+      "e": "Roman Bellic promettait villas et belles voitures dans ses lettres… la réalité est bien plus modeste !"
+    },
+    {
+      "d": 2,
+      "q": "Quel type de véhicule est le Faggio, présent dans de nombreux GTA ?",
+      "c": [
+        "Un scooter",
+        "Un camion",
+        "Un hélicoptère",
+        "Un bateau"
+      ],
+      "a": 0,
+      "e": "Le Faggio est un petit scooter, clin d’œil aux scooters italiens. Lent, mais parfait pour se faufiler."
+    },
+    {
+      "d": 2,
+      "q": "En quelle année se déroule GTA San Andreas ?",
+      "c": [
+        "1992",
+        "1986",
+        "2001",
+        "1998"
+      ],
+      "a": 0,
+      "e": "San Andreas se déroule en 1992, dans l’ambiance hip-hop de la côte Ouest du début des années 1990."
+    },
+    {
+      "d": 2,
+      "q": "Sur quelles consoles GTA V est-il sorti en premier ?",
+      "c": [
+        "PS3 et Xbox 360",
+        "PS4 et Xbox One",
+        "PS2 et Xbox",
+        "PS5 et Xbox Series"
+      ],
+      "a": 0,
+      "e": "D’abord sur PS3 et Xbox 360 en 2013, GTA V a ensuite été porté sur PS4, Xbox One, PC, puis PS5 et Xbox Series."
+    },
+    {
+      "d": 2,
+      "q": "Quel monument de Liberty City parodie la statue de la Liberté dans GTA IV ?",
+      "c": [
+        "La Statue of Happiness",
+        "La Statue of Freedom",
+        "La Lady Liberty",
+        "La Statue of Justice"
+      ],
+      "a": 0,
+      "e": "La Statue of Happiness brandit… un gobelet de café à la place de la torche."
+    },
+    {
+      "d": 2,
+      "q": "Quel acteur prête sa voix à l’officier corrompu Frank Tenpenny ?",
+      "c": [
+        "Samuel L. Jackson",
+        "Morgan Freeman",
+        "Denzel Washington",
+        "Laurence Fishburne"
+      ],
+      "a": 0,
+      "e": "Samuel L. Jackson incarne Tenpenny, le flic véreux qui fait chanter CJ tout au long de San Andreas."
+    },
+    {
+      "d": 2,
+      "q": "Quelle vue utilisait le tout premier GTA de 1997 ?",
+      "c": [
+        "Vue de dessus",
+        "Vue à la première personne",
+        "Vue isométrique 3D",
+        "Vue de profil"
+      ],
+      "a": 0,
+      "e": "GTA 1 et GTA 2 se jouent en vue aérienne, caméra au-dessus de la tête du héros. La 3D arrivera avec GTA III."
+    },
+    {
+      "d": 2,
+      "q": "Dans quelle ville se déroulent les extensions du premier GTA ?",
+      "c": [
+        "Londres",
+        "Paris",
+        "Berlin",
+        "Dublin"
+      ],
+      "a": 0,
+      "e": "GTA: London 1969 et London 1961 emmènent la série dans le Londres des années 1960."
+    },
+    {
+      "d": 2,
+      "q": "Quel véhicule militaire porte le nom de Rhino dans GTA ?",
+      "c": [
+        "Un char d’assaut",
+        "Un avion de chasse",
+        "Un hélicoptère",
+        "Un sous-marin"
+      ],
+      "a": 0,
+      "e": "Le Rhino est le tank de la série : quasi indestructible, il écrase les voitures sur son passage."
+    },
+    {
+      "d": 2,
+      "q": "Comment s’appelle le grand frère de CJ dans San Andreas ?",
+      "c": [
+        "Sweet",
+        "Big Smoke",
+        "Ryder",
+        "OG Loc"
+      ],
+      "a": 0,
+      "e": "Sean « Sweet » Johnson dirige les Grove Street Families. CJ a aussi une petite sœur, Kendl."
+    },
+    {
+      "d": 3,
+      "q": "Quel célèbre jeu le studio DMA Design avait-il créé avant GTA ?",
+      "c": [
+        "Lemmings",
+        "Worms",
+        "Rayman",
+        "Prince of Persia"
+      ],
+      "a": 0,
+      "e": "DMA Design, futur Rockstar North, s’est fait connaître en 1991 avec Lemmings. Worms, lui, vient de Team17."
+    },
+    {
+      "d": 3,
+      "q": "Qui trahit Claude dès l’introduction de GTA III ?",
+      "c": [
+        "Catalina",
+        "Maria",
+        "Misty",
+        "Asuka"
+      ],
+      "a": 0,
+      "e": "Sa complice Catalina le laisse pour mort pendant un braquage. On la retrouve plus jeune dans San Andreas."
+    },
+    {
+      "d": 3,
+      "q": "Quel acteur prête sa voix à Tommy Vercetti ?",
+      "c": [
+        "Ray Liotta",
+        "Robert De Niro",
+        "Al Pacino",
+        "Joe Pesci"
+      ],
+      "a": 0,
+      "e": "Ray Liotta, star des Affranchis, double Tommy. Vice City rend d’ailleurs hommage à Scarface."
+    },
+    {
+      "d": 3,
+      "q": "Qui est le héros de GTA: Liberty City Stories ?",
+      "c": [
+        "Toni Cipriani",
+        "Claude",
+        "Victor Vance",
+        "Salvatore Leone"
+      ],
+      "a": 0,
+      "e": "Toni Cipriani, homme de main de la famille Leone, déjà croisé dans GTA III, mène LCS sorti en 2005 sur PSP."
+    },
+    {
+      "d": 3,
+      "q": "Sur quelle console GTA: Chinatown Wars est-il d’abord sorti ?",
+      "c": [
+        "Nintendo DS",
+        "PSP",
+        "Wii",
+        "Game Boy Advance"
+      ],
+      "a": 0,
+      "e": "Chinatown Wars sort en 2009 sur DS, avec mini-jeux au stylet. Il arrive ensuite sur PSP et sur mobile."
+    },
+    {
+      "d": 3,
+      "q": "Qui est le héros de l’épisode The Lost and Damned (GTA IV) ?",
+      "c": [
+        "Johnny Klebitz",
+        "Luis Lopez",
+        "Billy Grey",
+        "Jim Fitzgerald"
+      ],
+      "a": 0,
+      "e": "Johnny Klebitz est le vice-président du club de bikers The Lost. Billy Grey en est le président."
+    },
+    {
+      "d": 3,
+      "q": "Qui est le héros de l’épisode The Ballad of Gay Tony (GTA IV) ?",
+      "c": [
+        "Luis Lopez",
+        "Tony Prince",
+        "Johnny Klebitz",
+        "Yusuf Amir"
+      ],
+      "a": 0,
+      "e": "Luis Fernando Lopez est le garde du corps et associé de Tony Prince, le roi des nuits de Liberty City."
+    },
+    {
+      "d": 3,
+      "q": "Combien de villes compte le premier GTA, sorti en 1997 ?",
+      "c": [
+        "Trois",
+        "Une",
+        "Deux",
+        "Quatre"
+      ],
+      "a": 0,
+      "e": "Liberty City, San Andreas et Vice City existent dès 1997 ! Elles ont été réinventées dans les épisodes suivants."
+    },
+    {
+      "d": 3,
+      "q": "Quels frères ont cofondé Rockstar Games ?",
+      "c": [
+        "Sam et Dan Houser",
+        "Les frères Wachowski",
+        "Les frères Coen",
+        "Les frères Russo"
+      ],
+      "a": 0,
+      "e": "Sam et Dan Houser ont cofondé Rockstar Games en 1998. Dan a coécrit les scénarios de nombreux épisodes."
+    },
+    {
+      "d": 3,
+      "q": "Dans GTA IV, quel quartier de Liberty City correspond à Manhattan ?",
+      "c": [
+        "Algonquin",
+        "Broker",
+        "Dukes",
+        "Bohan"
+      ],
+      "a": 0,
+      "e": "Algonquin = Manhattan, Broker = Brooklyn, Dukes = Queens, Bohan = Bronx, et Alderney = New Jersey."
+    },
+    {
+      "d": 3,
+      "q": "À quel baron de la drogue Tommy Vercetti prend-il son manoir ?",
+      "c": [
+        "Ricardo Diaz",
+        "Sonny Forelli",
+        "Umberto Robina",
+        "Avery Carrington"
+      ],
+      "a": 0,
+      "e": "Après la chute de Diaz, son manoir de Starfish Island devient le Vercetti Estate, QG de Tommy."
+    },
+    {
+      "d": 3,
+      "q": "Pour qui Franklin récupère-t-il des voitures au début de GTA V ?",
+      "c": [
+        "Simeon Yetarian",
+        "Lester Crest",
+        "Martin Madrazo",
+        "Devin Weston"
+      ],
+      "a": 0,
+      "e": "Simeon, concessionnaire véreux, emploie Franklin et Lamar pour reprendre des voitures… à sa façon."
+    },
+    {
+      "d": 3,
+      "q": "Quel est le vrai nom de famille de Michael De Santa ?",
+      "c": [
+        "Townley",
+        "Philips",
+        "Clinton",
+        "Crest"
+      ],
+      "a": 0,
+      "e": "Michael Townley a changé de nom en entrant sous protection. Philips, Clinton, Crest : Trevor, Franklin, Lester."
+    },
+    {
+      "d": 3,
+      "q": "Comment s’appelle la base militaire secrète de GTA San Andreas ?",
+      "c": [
+        "Area 69",
+        "Area 51",
+        "Fort Zancudo",
+        "Base Delta"
+      ],
+      "a": 0,
+      "e": "CJ s’infiltre dans Area 69, clin d’œil à la Zone 51, pour y voler un jetpack. Fort Zancudo, c’est GTA V."
+    },
+    {
+      "d": 3,
+      "q": "Quelle radio de Vice City diffuse du hard rock et du heavy metal ?",
+      "c": [
+        "V-Rock",
+        "Flash FM",
+        "Fever 105",
+        "Wave 103"
+      ],
+      "a": 0,
+      "e": "V-Rock, animée par Lazlow. Flash FM passe de la pop, Fever 105 du funk et Wave 103 de la new wave."
+    },
+    {
+      "d": 4,
+      "q": "Sous quel titre de travail le premier GTA a-t-il été développé ?",
+      "c": [
+        "Race’n’Chase",
+        "Car Wars",
+        "Street Crime",
+        "Urban Chase"
+      ],
+      "a": 0,
+      "e": "Le projet de DMA Design s’appelait Race’n’Chase avant de devenir Grand Theft Auto, sorti en 1997."
+    },
+    {
+      "d": 4,
+      "q": "Comment s’appelle la ville unique de GTA 2 ?",
+      "c": [
+        "Anywhere City",
+        "Liberty City",
+        "Future City",
+        "Nowhere City"
+      ],
+      "a": 0,
+      "e": "GTA 2 (1999) se déroule à Anywhere City, une ville rétro-futuriste découpée en trois quartiers."
+    },
+    {
+      "d": 4,
+      "q": "Quel gang de GTA 2 est une méga-corporation présente dans les trois quartiers ?",
+      "c": [
+        "Zaibatsu",
+        "Yakuza",
+        "Loonies",
+        "Krishnas"
+      ],
+      "a": 0,
+      "e": "La Zaibatsu Corporation est implantée partout, alors que chaque autre gang ne contrôle qu’un quartier."
+    },
+    {
+      "d": 4,
+      "q": "Quelle extension du premier GTA était téléchargeable gratuitement sur PC ?",
+      "c": [
+        "London 1961",
+        "London 1969",
+        "London 1966",
+        "Liverpool 1964"
+      ],
+      "a": 0,
+      "e": "London 1961 a été offerte sur PC après London 1969, l’extension payante parue en 1999 sur PC et PlayStation."
+    },
+    {
+      "d": 4,
+      "q": "Dans quelle ville écossaise le studio DMA Design a-t-il été fondé ?",
+      "c": [
+        "Dundee",
+        "Glasgow",
+        "Aberdeen",
+        "Inverness"
+      ],
+      "a": 0,
+      "e": "David Jones fonde DMA Design à Dundee. Devenu Rockstar North, le studio est aujourd’hui basé à Édimbourg."
+    },
+    {
+      "d": 4,
+      "q": "Quel animateur radio, souvent dans son propre rôle, revient dans GTA III, Vice City, San Andreas, IV et V ?",
+      "c": [
+        "Lazlow",
+        "Toni",
+        "Fernando",
+        "Maurice"
+      ],
+      "a": 0,
+      "e": "Lazlow Jones a aussi coécrit les radios de la série. Dans GTA V, on le croise même en personne."
+    },
+    {
+      "d": 4,
+      "q": "Quelle star du rock est le DJ de la radio K-DST dans San Andreas ?",
+      "c": [
+        "Axl Rose",
+        "Iggy Pop",
+        "Ozzy Osbourne",
+        "Lemmy"
+      ],
+      "a": 0,
+      "e": "Le chanteur de Guns N’ Roses incarne Tommy « The Nightmare » Smith. Iggy Pop, lui, anime une radio de GTA IV."
+    },
+    {
+      "d": 4,
+      "q": "Quel acteur incarne Trevor Philips dans GTA V ?",
+      "c": [
+        "Steven Ogg",
+        "Ned Luke",
+        "Shawn Fonteno",
+        "Michael Hollick"
+      ],
+      "a": 0,
+      "e": "Steven Ogg joue Trevor en capture de mouvement. Ned Luke est Michael, Shawn Fonteno est Franklin."
+    },
+    {
+      "d": 4,
+      "q": "Sur quel cargo Niko Bellic arrive-t-il à Liberty City ?",
+      "c": [
+        "Le Platypus",
+        "Le Pelican",
+        "Le Seagull",
+        "Le Albatross"
+      ],
+      "a": 0,
+      "e": "Le jeu s’ouvre sur l’arrivée du Platypus au port de Broker, Niko à son bord."
+    },
+    {
+      "d": 4,
+      "q": "Dans quel village enneigé se déroule le prologue de GTA V ?",
+      "c": [
+        "Ludendorff",
+        "Sandy Shores",
+        "Paleto Bay",
+        "Grapeseed"
+      ],
+      "a": 0,
+      "e": "Le prologue se passe à Ludendorff, dans le North Yankton, neuf ans avant l’histoire principale."
+    },
+    {
+      "d": 4,
+      "q": "Comment s’appelle le psychanalyste de Michael dans GTA V ?",
+      "c": [
+        "Dr Isiah Friedlander",
+        "Dr Ken Rosenberg",
+        "Dr Lester Crest",
+        "Dr Leonard Johnson"
+      ],
+      "a": 0,
+      "e": "Friedlander écoute les états d’âme de Michael… et se fait grassement payer pour ça."
+    },
+    {
+      "d": 4,
+      "q": "Laquelle de ces places boursières existe dans GTA V ?",
+      "c": [
+        "BAWSAQ",
+        "NASDOG",
+        "LSSE",
+        "Dow Jonas"
+      ],
+      "a": 0,
+      "e": "GTA V a deux bourses : BAWSAQ et LCN. Les assassinats de Lester font varier certaines actions."
+    },
+    {
+      "d": 4,
+      "q": "Quel moteur maison de Rockstar fait tourner GTA IV et GTA V ?",
+      "c": [
+        "RAGE",
+        "Unreal Engine",
+        "RenderWare",
+        "Frostbite"
+      ],
+      "a": 0,
+      "e": "RAGE (Rockstar Advanced Game Engine) succède à RenderWare, utilisé pour GTA III, Vice City et San Andreas."
+    },
+    {
+      "d": 4,
+      "q": "Comment s’appelle le héros de GTA Advance (2004) ?",
+      "c": [
+        "Mike",
+        "Claude",
+        "Vinnie",
+        "Toni"
+      ],
+      "a": 0,
+      "e": "Mike veut venger son ami Vinnie à Liberty City, un an avant GTA III. Le jeu est sorti sur Game Boy Advance."
+    },
+    {
+      "d": 4,
+      "q": "En quelle année se déroule GTA: Vice City Stories ?",
+      "c": [
+        "1984",
+        "1986",
+        "1992",
+        "1998"
+      ],
+      "a": 0,
+      "e": "VCS se passe en 1984, deux ans avant Vice City. Liberty City Stories, lui, se déroule en 1998."
+    }
+  ]
+}

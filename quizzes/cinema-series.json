@@ -1,0 +1,740 @@
+{
+  "format": 1,
+  "id": "cinema-series",
+  "title": "Cinéma et séries",
+  "emoji": "🎬",
+  "description": "60 questions sur les films, les séries, les dessins animés et les sagas cultes, du pop-corn à l’Oscar.",
+  "theme": "neon",
+  "timeLimit": 20,
+  "levelIcons": [
+    "🍿",
+    "🎞️",
+    "🎥",
+    "🏆"
+  ],
+  "logo": "clap",
+  "music": "auto",
+  "lang": "fr",
+  "questions": [
+    {
+      "d": 1,
+      "q": "Comment s’appelle le cow-boy de « Toy Story » ?",
+      "c": [
+        "Woody",
+        "Buzz l’Éclair",
+        "Rex",
+        "Bayonne"
+      ],
+      "a": 0,
+      "e": "Sorti en 1995, « Toy Story » est le tout premier long métrage entièrement réalisé en images de synthèse."
+    },
+    {
+      "d": 1,
+      "q": "Dans « Le Roi lion », comment s’appelle l’oncle de Simba ?",
+      "c": [
+        "Scar",
+        "Mufasa",
+        "Rafiki",
+        "Zazu"
+      ],
+      "a": 0,
+      "e": "Mufasa est le père de Simba, Rafiki le vieux mandrill et Zazu le calao conseiller."
+    },
+    {
+      "d": 1,
+      "q": "Quel jeune sorcier porte une cicatrice en forme d’éclair ?",
+      "c": [
+        "Harry Potter",
+        "Ron Weasley",
+        "Drago Malefoy",
+        "Neville Londubat"
+      ],
+      "a": 0,
+      "e": "Les livres de J. K. Rowling ont été adaptés en huit films entre 2001 et 2011."
+    },
+    {
+      "d": 1,
+      "q": "Dans « La Reine des neiges », comment s’appelle le bonhomme de neige ?",
+      "c": [
+        "Olaf",
+        "Sven",
+        "Kristoff",
+        "Hans"
+      ],
+      "a": 0,
+      "e": "Olaf adore les câlins… et rêve de découvrir l’été !"
+    },
+    {
+      "d": 1,
+      "q": "Dans « Le Monde de Nemo », comment s’appelle le père de Nemo ?",
+      "c": [
+        "Marin",
+        "Dory",
+        "Crush",
+        "Bruce"
+      ],
+      "a": 0,
+      "e": "Dory est la poissonne distraite, Crush la tortue et Bruce le requin végétarien."
+    },
+    {
+      "d": 1,
+      "q": "Quel super-héros est surnommé « l’homme-araignée » ?",
+      "c": [
+        "Spider-Man",
+        "Batman",
+        "Superman",
+        "Iron Man"
+      ],
+      "a": 0,
+      "e": "Peter Parker obtient ses pouvoirs après avoir été mordu par une araignée."
+    },
+    {
+      "d": 1,
+      "q": "Quel animal bavard accompagne Shrek dès le premier film ?",
+      "c": [
+        "Un âne",
+        "Un chat",
+        "Un cheval",
+        "Un cochon"
+      ],
+      "a": 0,
+      "e": "Le Chat potté, lui, n’arrive que dans « Shrek 2 »."
+    },
+    {
+      "d": 1,
+      "q": "Comment s’appelle la célèbre souris de Walt Disney ?",
+      "c": [
+        "Mickey",
+        "Jerry",
+        "Speedy",
+        "Stuart"
+      ],
+      "a": 0,
+      "e": "Mickey est devenu célèbre en 1928 avec le court métrage sonore « Steamboat Willie »."
+    },
+    {
+      "d": 1,
+      "q": "Comment s’appelle l’extraterrestre du film de Steven Spielberg sorti en 1982 ?",
+      "c": [
+        "E.T.",
+        "Alf",
+        "Yoda",
+        "Stitch"
+      ],
+      "a": 0,
+      "e": "E.T. veut rentrer chez lui, et Elliott l’aide en le cachant dans sa chambre."
+    },
+    {
+      "d": 1,
+      "q": "Quelle princesse perd sa pantoufle de verre en quittant le bal ?",
+      "c": [
+        "Cendrillon",
+        "Blanche-Neige",
+        "Raiponce",
+        "Ariel"
+      ],
+      "a": 0,
+      "e": "Le dessin animé de Disney est sorti en 1950, d’après le conte de Charles Perrault."
+    },
+    {
+      "d": 1,
+      "q": "De quelle couleur sont les Minions ?",
+      "c": [
+        "Jaune",
+        "Vert",
+        "Bleu",
+        "Orange"
+      ],
+      "a": 0,
+      "e": "Ces petites créatures sont apparues dans « Moi, moche et méchant » en 2010."
+    },
+    {
+      "d": 1,
+      "q": "Qui est le meilleur ami de Bob l’éponge ?",
+      "c": [
+        "Patrick",
+        "Carlo",
+        "Plankton",
+        "Monsieur Krabs"
+      ],
+      "a": 0,
+      "e": "Patrick l’étoile de mer vit sous un rocher, juste à côté de l’ananas de Bob."
+    },
+    {
+      "d": 1,
+      "q": "Dans quelle ville se déroule le film d’animation « Ratatouille » ?",
+      "c": [
+        "Paris",
+        "Lyon",
+        "Rome",
+        "Marseille"
+      ],
+      "a": 0,
+      "e": "Rémy, un rat cuisinier, y réalise son rêve dans un grand restaurant."
+    },
+    {
+      "d": 1,
+      "q": "Dans « Star Wars », qui est le père de Luke Skywalker ?",
+      "c": [
+        "Dark Vador",
+        "Obi-Wan Kenobi",
+        "Han Solo",
+        "Yoda"
+      ],
+      "a": 0,
+      "e": "Cette révélation dans « L’Empire contre-attaque » (1980) est l’une des plus célèbres du cinéma."
+    },
+    {
+      "d": 1,
+      "q": "Comment s’appelle le chien de Tintin ?",
+      "c": [
+        "Milou",
+        "Idéfix",
+        "Rantanplan",
+        "Pluto"
+      ],
+      "a": 0,
+      "e": "Idéfix est le chien d’Obélix, Pluto celui de Mickey, et Rantanplan vient de « Lucky Luke »."
+    },
+    {
+      "d": 2,
+      "q": "Qui a réalisé le film « Titanic » sorti en 1997 ?",
+      "c": [
+        "James Cameron",
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Martin Scorsese"
+      ],
+      "a": 0,
+      "e": "Passionné par l’épave, James Cameron est lui-même descendu la filmer en submersible."
+    },
+    {
+      "d": 2,
+      "q": "Quel acteur incarne Jack Sparrow dans « Pirates des Caraïbes » ?",
+      "c": [
+        "Johnny Depp",
+        "Orlando Bloom",
+        "Brad Pitt",
+        "Leonardo DiCaprio"
+      ],
+      "a": 0,
+      "e": "Pour son jeu, Johnny Depp s’est en partie inspiré du guitariste Keith Richards."
+    },
+    {
+      "d": 2,
+      "q": "Dans quelle ville vit la famille Simpson ?",
+      "c": [
+        "Springfield",
+        "South Park",
+        "Quahog",
+        "Shelbyville"
+      ],
+      "a": 0,
+      "e": "Il existe des dizaines de Springfield aux États-Unis : impossible de savoir dans quel État elle se trouve."
+    },
+    {
+      "d": 2,
+      "q": "Quel hobbit est chargé de détruire l’Anneau unique ?",
+      "c": [
+        "Frodon",
+        "Bilbon",
+        "Sam",
+        "Merry"
+      ],
+      "a": 0,
+      "e": "Frodon hérite de l’Anneau de Bilbon et part le détruire dans la Montagne du Destin."
+    },
+    {
+      "d": 2,
+      "q": "Qui joue Obélix dans « Astérix et Obélix contre César » (1999) ?",
+      "c": [
+        "Gérard Depardieu",
+        "Christian Clavier",
+        "Jean Reno",
+        "Gérard Jugnot"
+      ],
+      "a": 0,
+      "e": "Christian Clavier y incarne Astérix, aux côtés de Gérard Depardieu."
+    },
+    {
+      "d": 2,
+      "q": "Dans quelle maison de Poudlard est Harry Potter ?",
+      "c": [
+        "Gryffondor",
+        "Serpentard",
+        "Poufsouffle",
+        "Serdaigle"
+      ],
+      "a": 0,
+      "e": "Le Choixpeau avait hésité à l’envoyer à Serpentard !"
+    },
+    {
+      "d": 2,
+      "q": "Qui a réalisé « Jurassic Park » ?",
+      "c": [
+        "Steven Spielberg",
+        "James Cameron",
+        "George Lucas",
+        "Peter Jackson"
+      ],
+      "a": 0,
+      "e": "Sorti en 1993, le film a révolutionné les effets spéciaux avec ses dinosaures numériques."
+    },
+    {
+      "d": 2,
+      "q": "Dans quelle série s’affrontent les familles Stark et Lannister ?",
+      "c": [
+        "Game of Thrones",
+        "The Witcher",
+        "Vikings",
+        "Rome"
+      ],
+      "a": 0,
+      "e": "La série est adaptée des romans de George R. R. Martin."
+    },
+    {
+      "d": 2,
+      "q": "Dans quelle ville vivent les personnages de la série « Friends » ?",
+      "c": [
+        "New York",
+        "Los Angeles",
+        "Chicago",
+        "Boston"
+      ],
+      "a": 0,
+      "e": "Le café Central Perk est leur point de ralliement à Manhattan."
+    },
+    {
+      "d": 2,
+      "q": "Quel acteur joue le rôle de Forrest Gump ?",
+      "c": [
+        "Tom Hanks",
+        "Tom Cruise",
+        "Kevin Costner",
+        "Robin Williams"
+      ],
+      "a": 0,
+      "e": "Ce rôle lui a valu son deuxième Oscar du meilleur acteur d’affilée, en 1995."
+    },
+    {
+      "d": 2,
+      "q": "Quel est le métier d’Indiana Jones ?",
+      "c": [
+        "Archéologue",
+        "Pilote",
+        "Détective",
+        "Journaliste"
+      ],
+      "a": 0,
+      "e": "Quand il ne court pas après des trésors, il enseigne l’archéologie à l’université."
+    },
+    {
+      "d": 2,
+      "q": "Quel studio a créé « Toy Story » ?",
+      "c": [
+        "Pixar",
+        "DreamWorks",
+        "Illumination",
+        "Blue Sky"
+      ],
+      "a": 0,
+      "e": "Pixar a ensuite enchaîné avec « 1001 pattes », « Monstres et Cie » ou « Le Monde de Nemo »."
+    },
+    {
+      "d": 2,
+      "q": "Quel est le matricule de l’agent secret James Bond ?",
+      "c": [
+        "007",
+        "001",
+        "117",
+        "008"
+      ],
+      "a": 0,
+      "e": "Le double zéro signifie qu’il a le « permis de tuer »."
+    },
+    {
+      "d": 2,
+      "q": "Dans « Retour vers le futur », quelle voiture sert de machine à voyager dans le temps ?",
+      "c": [
+        "Une DeLorean",
+        "Une Ford Mustang",
+        "Une Cadillac",
+        "Une Coccinelle"
+      ],
+      "a": 0,
+      "e": "Elle doit atteindre 88 miles à l’heure, soit environ 140 km/h, pour voyager dans le temps."
+    },
+    {
+      "d": 2,
+      "q": "Qui a créé la saga « Star Wars » ?",
+      "c": [
+        "George Lucas",
+        "Steven Spielberg",
+        "J. J. Abrams",
+        "Ridley Scott"
+      ],
+      "a": 0,
+      "e": "Le premier film est sorti en 1977 et a révolutionné les effets spéciaux."
+    },
+    {
+      "d": 3,
+      "q": "Combien d’Oscars le film « Titanic » a-t-il remportés ?",
+      "c": [
+        "11",
+        "7",
+        "14",
+        "5"
+      ],
+      "a": 0,
+      "e": "Pour 14 nominations ! Il a égalé les 11 statuettes de « Ben-Hur » (1959)."
+    },
+    {
+      "d": 3,
+      "q": "Qui a réalisé « Le Fabuleux Destin d’Amélie Poulain » ?",
+      "c": [
+        "Jean-Pierre Jeunet",
+        "Luc Besson",
+        "Jean-Jacques Annaud",
+        "Michel Gondry"
+      ],
+      "a": 0,
+      "e": "Sorti en 2001, le film a fait découvrir Montmartre au monde entier, avec Audrey Tautou."
+    },
+    {
+      "d": 3,
+      "q": "Qui a réalisé « Le Grand Bleu » (1988) ?",
+      "c": [
+        "Luc Besson",
+        "Jean-Pierre Jeunet",
+        "Claude Lelouch",
+        "Jacques Audiard"
+      ],
+      "a": 0,
+      "e": "Le film s’inspire de la rivalité entre les apnéistes Jacques Mayol et Enzo Maiorca."
+    },
+    {
+      "d": 3,
+      "q": "Dans « Matrix », quelle pilule Neo choisit-il ?",
+      "c": [
+        "La rouge",
+        "La bleue",
+        "La verte",
+        "La blanche"
+      ],
+      "a": 0,
+      "e": "La pilule rouge lui révèle la vérité ; la bleue l’aurait renvoyé à sa vie ordinaire."
+    },
+    {
+      "d": 3,
+      "q": "Qui a organisé la première projection publique payante de cinéma en 1895 ?",
+      "c": [
+        "Les frères Lumière",
+        "Les frères Pathé",
+        "Les frères Warner",
+        "Les frères Coen"
+      ],
+      "a": 0,
+      "e": "C’était le 28 décembre 1895, au Salon indien du Grand Café, à Paris."
+    },
+    {
+      "d": 3,
+      "q": "Dans « Breaking Bad », quel est le métier de Walter White au début de la série ?",
+      "c": [
+        "Professeur de chimie",
+        "Pharmacien",
+        "Avocat",
+        "Policier"
+      ],
+      "a": 0,
+      "e": "Atteint d’un cancer, ce professeur de lycée bascule dans le crime pour mettre sa famille à l’abri."
+    },
+    {
+      "d": 3,
+      "q": "Qui joue le Joker dans « The Dark Knight » (2008) ?",
+      "c": [
+        "Heath Ledger",
+        "Joaquin Phoenix",
+        "Jack Nicholson",
+        "Jared Leto"
+      ],
+      "a": 0,
+      "e": "Il a reçu un Oscar à titre posthume pour ce rôle."
+    },
+    {
+      "d": 3,
+      "q": "Quel compositeur a signé la musique de « Star Wars » et « Jurassic Park » ?",
+      "c": [
+        "John Williams",
+        "Hans Zimmer",
+        "Ennio Morricone",
+        "Danny Elfman"
+      ],
+      "a": 0,
+      "e": "On lui doit aussi les musiques des « Dents de la mer », d’« E.T. » et d’« Indiana Jones »."
+    },
+    {
+      "d": 3,
+      "q": "Dans quel pays a été tournée la trilogie « Le Seigneur des anneaux » ?",
+      "c": [
+        "La Nouvelle-Zélande",
+        "L’Irlande",
+        "Le Canada",
+        "L’Islande"
+      ],
+      "a": 0,
+      "e": "Le réalisateur Peter Jackson est néo-zélandais : son pays est devenu la Terre du Milieu."
+    },
+    {
+      "d": 3,
+      "q": "Quel film de Hayao Miyazaki a remporté l’Oscar du meilleur film d’animation ?",
+      "c": [
+        "Le Voyage de Chihiro",
+        "Mon voisin Totoro",
+        "Princesse Mononoké",
+        "Le Château ambulant"
+      ],
+      "a": 0,
+      "e": "Il a reçu cet Oscar en 2003, après avoir obtenu l’Ours d’or à Berlin."
+    },
+    {
+      "d": 3,
+      "q": "Quelle série se déroule dans la petite ville de Hawkins ?",
+      "c": [
+        "Stranger Things",
+        "Dark",
+        "Riverdale",
+        "Twin Peaks"
+      ],
+      "a": 0,
+      "e": "Cette ville imaginaire de l’Indiana est le théâtre d’étranges phénomènes dans les années 1980."
+    },
+    {
+      "d": 3,
+      "q": "Comment s’appelle le vaisseau de Han Solo ?",
+      "c": [
+        "Le Faucon Millenium",
+        "L’Étoile noire",
+        "L’Enterprise",
+        "Le Nostromo"
+      ],
+      "a": 0,
+      "e": "L’Enterprise vient de « Star Trek » et le Nostromo d’« Alien »."
+    },
+    {
+      "d": 3,
+      "q": "Qui a réalisé « Pulp Fiction » ?",
+      "c": [
+        "Quentin Tarantino",
+        "Martin Scorsese",
+        "David Fincher",
+        "Guy Ritchie"
+      ],
+      "a": 0,
+      "e": "Le film a remporté la Palme d’or au Festival de Cannes en 1994."
+    },
+    {
+      "d": 3,
+      "q": "Dans « Bienvenue chez les Ch’tis », dans quelle ville Philippe est-il muté ?",
+      "c": [
+        "Bergues",
+        "Lille",
+        "Dunkerque",
+        "Calais"
+      ],
+      "a": 0,
+      "e": "Réalisé par Dany Boon en 2008, le film a attiré plus de 20 millions de spectateurs en France."
+    },
+    {
+      "d": 3,
+      "q": "Quel film d’Alfred Hitchcock contient la célèbre scène de la douche ?",
+      "c": [
+        "Psychose",
+        "Les Oiseaux",
+        "Sueurs froides",
+        "Fenêtre sur cour"
+      ],
+      "a": 0,
+      "e": "Sorti en 1960, ce thriller a fait frissonner des générations de spectateurs sous la douche."
+    },
+    {
+      "d": 4,
+      "q": "Quel est le premier long métrage d’animation des studios Disney (1937) ?",
+      "c": [
+        "Blanche-Neige et les Sept Nains",
+        "Pinocchio",
+        "Fantasia",
+        "Bambi"
+      ],
+      "a": 0,
+      "e": "Beaucoup le surnommaient « la folie de Disney » avant sa sortie… et ce fut un triomphe."
+    },
+    {
+      "d": 4,
+      "q": "Qui a réalisé « 2001, l’Odyssée de l’espace » ?",
+      "c": [
+        "Stanley Kubrick",
+        "Ridley Scott",
+        "Andreï Tarkovski",
+        "George Lucas"
+      ],
+      "a": 0,
+      "e": "Sorti en 1968, le film met en scène HAL 9000, un ordinateur de bord inquiétant."
+    },
+    {
+      "d": 4,
+      "q": "Qui a réalisé « Les Quatre Cents Coups » (1959) ?",
+      "c": [
+        "François Truffaut",
+        "Jean-Luc Godard",
+        "Claude Chabrol",
+        "Éric Rohmer"
+      ],
+      "a": 0,
+      "e": "Ce film est l’un des manifestes de la Nouvelle Vague, avec Jean-Pierre Léaud."
+    },
+    {
+      "d": 4,
+      "q": "Quel acteur a été le premier à gagner trois Oscars du meilleur acteur ?",
+      "c": [
+        "Daniel Day-Lewis",
+        "Tom Hanks",
+        "Marlon Brando",
+        "Al Pacino"
+      ],
+      "a": 0,
+      "e": "Pour « My Left Foot », « There Will Be Blood » et « Lincoln »."
+    },
+    {
+      "d": 4,
+      "q": "Comment s’appelle la planète natale de Superman ?",
+      "c": [
+        "Krypton",
+        "Vulcain",
+        "Tatooine",
+        "Gallifrey"
+      ],
+      "a": 0,
+      "e": "Vulcain vient de « Star Trek », Tatooine de « Star Wars » et Gallifrey de « Doctor Who »."
+    },
+    {
+      "d": 4,
+      "q": "Qui a réalisé « Le Voyage dans la Lune » en 1902 ?",
+      "c": [
+        "Georges Méliès",
+        "Louis Lumière",
+        "Charles Pathé",
+        "Abel Gance"
+      ],
+      "a": 0,
+      "e": "L’image de la fusée plantée dans l’œil de la Lune est l’une des plus célèbres du cinéma."
+    },
+    {
+      "d": 4,
+      "q": "Dans quelle série suit-on les employés de l’entreprise Dunder Mifflin ?",
+      "c": [
+        "The Office",
+        "Suits",
+        "Mad Men",
+        "Parks and Recreation"
+      ],
+      "a": 0,
+      "e": "Cette version américaine est adaptée d’une série britannique de Ricky Gervais et Stephen Merchant."
+    },
+    {
+      "d": 4,
+      "q": "Quel est le vrai nom de Dark Vador ?",
+      "c": [
+        "Anakin Skywalker",
+        "Ben Kenobi",
+        "Luke Skywalker",
+        "Sheev Palpatine"
+      ],
+      "a": 0,
+      "e": "Sa jeunesse et sa chute sont racontées dans la prélogie sortie entre 1999 et 2005."
+    },
+    {
+      "d": 4,
+      "q": "Quel est le premier film en langue non anglaise à avoir reçu l’Oscar du meilleur film ?",
+      "c": [
+        "Parasite",
+        "Roma",
+        "Amour",
+        "Tigre et Dragon"
+      ],
+      "a": 0,
+      "e": "Le film sud-coréen de Bong Joon-ho a aussi remporté la Palme d’or en 2019."
+    },
+    {
+      "d": 4,
+      "q": "Combien de films compte la saga « Harry Potter », sans « Les Animaux fantastiques » ?",
+      "c": [
+        "8",
+        "7",
+        "9",
+        "6"
+      ],
+      "a": 0,
+      "e": "Sept livres, mais huit films : « Les Reliques de la Mort » a été coupé en deux parties."
+    },
+    {
+      "d": 4,
+      "q": "Qui a écrit les dialogues des « Tontons flingueurs » (1963) ?",
+      "c": [
+        "Michel Audiard",
+        "Jacques Prévert",
+        "Francis Veber",
+        "Marcel Pagnol"
+      ],
+      "a": 0,
+      "e": "Réalisé par Georges Lautner, le film est devenu culte grâce à ses répliques."
+    },
+    {
+      "d": 4,
+      "q": "Quelle actrice a reçu l’Oscar pour son rôle d’Édith Piaf dans « La Môme » ?",
+      "c": [
+        "Marion Cotillard",
+        "Audrey Tautou",
+        "Juliette Binoche",
+        "Isabelle Huppert"
+      ],
+      "a": 0,
+      "e": "Elle a remporté l’Oscar de la meilleure actrice en 2008."
+    },
+    {
+      "d": 4,
+      "q": "Quel studio a produit le film d’animation « Shrek » ?",
+      "c": [
+        "DreamWorks",
+        "Pixar",
+        "Disney",
+        "Illumination"
+      ],
+      "a": 0,
+      "e": "En 2002, « Shrek » a reçu le tout premier Oscar du meilleur film d’animation."
+    },
+    {
+      "d": 4,
+      "q": "Dans « Le Parrain », quel est le nom de la famille de Vito et Michael ?",
+      "c": [
+        "Corleone",
+        "Soprano",
+        "Montana",
+        "Gambino"
+      ],
+      "a": 0,
+      "e": "Le film de Francis Ford Coppola (1972) est adapté du roman de Mario Puzo."
+    },
+    {
+      "d": 4,
+      "q": "Qui a créé la série « Kaamelott » ?",
+      "c": [
+        "Alexandre Astier",
+        "Kad Merad",
+        "Jean Dujardin",
+        "Éric Judor"
+      ],
+      "a": 0,
+      "e": "Alexandre Astier y joue aussi le roi Arthur et en compose la musique."
+    }
+  ]
+}

@@ -1,0 +1,1458 @@
+{
+  "format": 1,
+  "id": "plongee-exemple",
+  "title": "Quiz Plongée",
+  "emoji": "🤿",
+  "description": "120 questions de plongée, du baptême au N3 (FFESSM) : signes, matériel, physique, physiologie, sécurité.",
+  "theme": "ocean",
+  "timeLimit": 20,
+  "levelIcons": [
+    "🐠",
+    "🐙",
+    "🦈",
+    "☠️"
+  ],
+  "questions": [
+    {
+      "d": 1,
+      "q": "Que signifie le signe « pouce levé » sous l’eau ?",
+      "c": [
+        "On remonte",
+        "Tout va bien",
+        "Super plongée",
+        "J’ai froid"
+      ],
+      "a": 0,
+      "e": "Sous l’eau, le pouce levé veut dire « on remonte ». Pour dire que tout va bien, on forme un rond avec le pouce et l’index."
+    },
+    {
+      "d": 1,
+      "q": "Quel signe veut dire « tout va bien » sous l’eau ?",
+      "c": [
+        "Pouce et index formant un rond",
+        "Pouce levé",
+        "Main à plat qui oscille",
+        "Poing fermé"
+      ],
+      "a": 0,
+      "e": "Le rond pouce-index, c’est le OK. Le pouce levé, c’est « on remonte »."
+    },
+    {
+      "d": 1,
+      "q": "Que signifie une main à plat qui oscille de gauche à droite ?",
+      "c": [
+        "Quelque chose ne va pas",
+        "On tourne à droite",
+        "Je vois un poisson plat",
+        "Je suis sur réserve"
+      ],
+      "a": 0,
+      "e": "C’est le signe « ça ne va pas » : le plongeur indique ensuite ce qui pose problème."
+    },
+    {
+      "d": 1,
+      "q": "En surface, un plongeur agite le bras de haut en bas. Ça veut dire :",
+      "c": [
+        "Il a besoin d’aide",
+        "Il dit bonjour au bateau",
+        "Tout va bien",
+        "Il attend son binôme"
+      ],
+      "a": 0,
+      "e": "Bras agité de haut en bas = détresse, besoin d’assistance. Le OK en surface se fait avec le bras en rond au-dessus de la tête."
+    },
+    {
+      "d": 1,
+      "q": "Quel gaz respire-t-on en plongée loisir classique ?",
+      "c": [
+        "De l’air comprimé",
+        "De l’oxygène pur",
+        "De l’hélium",
+        "De l’azote pur"
+      ],
+      "a": 0,
+      "e": "Les bouteilles « classiques » contiennent de l’air comprimé : environ 79 % d’azote et 21 % d’oxygène."
+    },
+    {
+      "d": 1,
+      "q": "À quelle profondeur la pression absolue atteint-elle 2 bars en mer ?",
+      "c": [
+        "10 m",
+        "20 m",
+        "5 m",
+        "2 m"
+      ],
+      "a": 0,
+      "e": "1 bar de pression atmosphérique + 1 bar tous les 10 m d’eau : 2 bars à 10 m."
+    },
+    {
+      "d": 1,
+      "q": "Quelle est la pression atmosphérique au niveau de la mer ?",
+      "c": [
+        "Environ 1 bar",
+        "Environ 0,5 bar",
+        "Environ 2 bars",
+        "Environ 10 bars"
+      ],
+      "a": 0,
+      "e": "Environ 1 bar (1013 hPa), qui s’ajoute à la pression de l’eau."
+    },
+    {
+      "d": 1,
+      "q": "Que signifie le pavillon « Alpha » (blanc et bleu) sur un bateau ?",
+      "c": [
+        "Plongeurs en immersion, s’écarter",
+        "Bateau en panne",
+        "Pêche en cours",
+        "Bateau de secours"
+      ],
+      "a": 0,
+      "e": "Le pavillon Alpha signale des plongeurs dans l’eau : les autres bateaux doivent s’écarter et ralentir."
+    },
+    {
+      "d": 1,
+      "q": "Pourquoi ne faut-il jamais bloquer sa respiration en remontant ?",
+      "c": [
+        "Risque de surpression pulmonaire",
+        "Risque de narcose",
+        "Pour ne pas consommer trop d’air",
+        "Pour ne pas faire de bulles"
+      ],
+      "a": 0,
+      "e": "L’air des poumons se dilate en remontant. Poumons bloqués = surpression pulmonaire, accident très grave."
+    },
+    {
+      "d": 1,
+      "q": "Comment s’appelle la manœuvre la plus courante pour équilibrer ses oreilles ?",
+      "c": [
+        "Valsalva",
+        "Heimlich",
+        "Archimède",
+        "Mariotte"
+      ],
+      "a": 0,
+      "e": "Le Valsalva : on se pince le nez et on souffle doucement, bouche fermée."
+    },
+    {
+      "d": 1,
+      "q": "Comment appelle-t-on l’équipement qui délivre l’air à la pression ambiante ?",
+      "c": [
+        "Le détendeur",
+        "Le manomètre",
+        "Le robinet",
+        "Le gilet"
+      ],
+      "a": 0,
+      "e": "Le détendeur fait passer l’air de la haute pression de la bouteille à la pression ambiante, pour qu’on puisse le respirer."
+    },
+    {
+      "d": 1,
+      "q": "Comment appelle-t-on un groupe de plongeurs qui évoluent ensemble ?",
+      "c": [
+        "Une palanquée",
+        "Une escouade",
+        "Un banc",
+        "Une cordée"
+      ],
+      "a": 0,
+      "e": "La palanquée, c’est le groupe de plongeurs qui plongent ensemble sous l’eau."
+    },
+    {
+      "d": 1,
+      "q": "Quelle couleur disparaît en premier quand on descend ?",
+      "c": [
+        "Le rouge",
+        "Le bleu",
+        "Le vert",
+        "Le violet"
+      ],
+      "a": 0,
+      "e": "Le rouge est absorbé dès les premiers mètres, ensuite l’orange puis le jaune. Le bleu va le plus loin."
+    },
+    {
+      "d": 1,
+      "q": "À quoi sert le gilet stabilisateur ?",
+      "c": [
+        "À régler sa flottabilité",
+        "À se protéger du froid",
+        "À stocker de l’air de secours",
+        "À aller plus vite"
+      ],
+      "a": 0,
+      "e": "On ajoute ou on retire de l’air dans la stab pour être neutre dans l’eau et flotter en surface."
+    },
+    {
+      "d": 1,
+      "q": "Sous l’eau avec un masque, les objets paraissent :",
+      "c": [
+        "Plus gros et plus proches",
+        "Plus petits et plus loin",
+        "Exactement pareils",
+        "Plus gros mais plus loin"
+      ],
+      "a": 0,
+      "e": "La réfraction les fait paraître environ 1/3 plus gros et 1/4 plus proches."
+    },
+    {
+      "d": 1,
+      "q": "À quoi sert l’octopus ?",
+      "c": [
+        "C’est un 2e étage de secours pour un autre plongeur",
+        "C’est une lampe",
+        "Il mesure la profondeur",
+        "Il gonfle le parachute"
+      ],
+      "a": 0,
+      "e": "L’octopus est un deuxième embout branché sur le détendeur, pour donner de l’air à un plongeur en panne."
+    },
+    {
+      "d": 1,
+      "q": "Que montre le manomètre ?",
+      "c": [
+        "La pression d’air restant dans la bouteille",
+        "La profondeur",
+        "La température",
+        "La vitesse de remontée"
+      ],
+      "a": 0,
+      "e": "Le manomètre indique la pression dans la bouteille, en bars : c’est la jauge d’air."
+    },
+    {
+      "d": 1,
+      "q": "Pourquoi le masque de plongée couvre-t-il aussi le nez ?",
+      "c": [
+        "Pour pouvoir souffler dedans et l’équilibrer",
+        "Pour empêcher de respirer par le nez",
+        "Pour garder le chaud",
+        "C’est juste esthétique"
+      ],
+      "a": 0,
+      "e": "On souffle par le nez pour équilibrer la pression du masque, sinon il « ventouse » le visage (placage de masque)."
+    },
+    {
+      "d": 1,
+      "q": "Jusqu’à quelle profondeur maximum peut-on faire un baptême de plongée ?",
+      "c": [
+        "6 m",
+        "12 m",
+        "20 m",
+        "3 m"
+      ],
+      "a": 0,
+      "e": "Le baptême se fait dans l’espace 0-6 m, avec un encadrant pour une personne."
+    },
+    {
+      "d": 1,
+      "q": "Jusqu’à quelle profondeur un plongeur Niveau 1 peut-il plonger encadré ?",
+      "c": [
+        "20 m",
+        "12 m",
+        "40 m",
+        "6 m"
+      ],
+      "a": 0,
+      "e": "Le N1 correspond à PE20 : plongée encadrée jusqu’à 20 m."
+    },
+    {
+      "d": 1,
+      "q": "Une bouteille de 12 L gonflée à 200 bars contient environ combien d’air en surface ?",
+      "c": [
+        "2 400 L",
+        "200 L",
+        "1 200 L",
+        "12 000 L"
+      ],
+      "a": 0,
+      "e": "12 L × 200 bars = 2 400 L d’air à la pression atmosphérique."
+    },
+    {
+      "d": 1,
+      "q": "Le corail, c’est :",
+      "c": [
+        "Un animal",
+        "Une plante",
+        "Un minéral",
+        "Une algue"
+      ],
+      "a": 0,
+      "e": "Les coraux sont des colonies de petits animaux, les polypes, de la famille des cnidaires (comme les méduses)."
+    },
+    {
+      "d": 1,
+      "q": "Quel est le plus gros poisson du monde ?",
+      "c": [
+        "Le requin-baleine",
+        "La baleine bleue",
+        "Le grand requin blanc",
+        "La raie manta"
+      ],
+      "a": 0,
+      "e": "Le requin-baleine. La baleine bleue est plus grosse, mais c’est un mammifère, pas un poisson."
+    },
+    {
+      "d": 1,
+      "q": "Chez l’hippocampe, qui porte les œufs jusqu’à l’éclosion ?",
+      "c": [
+        "Le mâle",
+        "La femelle",
+        "Les deux à tour de rôle",
+        "Personne, ils flottent librement"
+      ],
+      "a": 0,
+      "e": "La femelle dépose ses œufs dans la poche ventrale du mâle, et c’est lui qui « accouche »."
+    },
+    {
+      "d": 1,
+      "q": "Dans quoi vit le poisson-clown ?",
+      "c": [
+        "Une anémone de mer",
+        "Une éponge",
+        "Une gorgone",
+        "Un bénitier"
+      ],
+      "a": 0,
+      "e": "Il vit en symbiose avec l’anémone : son mucus le protège des cellules urticantes."
+    },
+    {
+      "d": 1,
+      "q": "Pourquoi la rascasse est-elle dangereuse ?",
+      "c": [
+        "Ses épines sont venimeuses",
+        "Elle mord fort",
+        "Elle est électrique",
+        "Elle crache de l’encre"
+      ],
+      "a": 0,
+      "e": "Ses épines dorsales injectent un venin très douloureux. Elle est surtout dangereuse parce qu’elle est très bien camouflée."
+    },
+    {
+      "d": 1,
+      "q": "Que fait-on en général si on perd son binôme sous l’eau ?",
+      "c": [
+        "On le cherche environ une minute puis on remonte",
+        "On continue la plongée seul",
+        "On descend plus profond pour mieux voir",
+        "On attend au fond jusqu’à la fin de l’air"
+      ],
+      "a": 0,
+      "e": "On fait un tour d’horizon, on cherche les bulles, puis on remonte pour se retrouver en surface."
+    },
+    {
+      "d": 1,
+      "q": "Comment appelle-t-on aussi la narcose à l’azote ?",
+      "c": [
+        "L’ivresse des profondeurs",
+        "Le mal des caissons",
+        "Le coup de ventouse",
+        "La fièvre bleue"
+      ],
+      "a": 0,
+      "e": "La narcose, c’est l’ivresse des profondeurs : l’azote sous pression a un effet un peu comme l’alcool."
+    },
+    {
+      "d": 1,
+      "q": "À quoi sert le parachute de palier ?",
+      "c": [
+        "À signaler sa position en surface",
+        "À freiner la descente",
+        "À remonter plus vite",
+        "À porter la bouteille"
+      ],
+      "a": 0,
+      "e": "On le gonfle et on l’envoie en surface pendant le palier, pour que le bateau voie où on est."
+    },
+    {
+      "d": 2,
+      "q": "Un ballon de 6 L à 30 m remonte en surface. Quel volume fait-il en surface ?",
+      "c": [
+        "24 L",
+        "18 L",
+        "12 L",
+        "36 L"
+      ],
+      "a": 0,
+      "e": "Loi de Mariotte : à 30 m on est à 4 bars. 6 L × 4 = 24 L à 1 bar."
+    },
+    {
+      "d": 2,
+      "q": "Entre quelles profondeurs la variation de volume est-elle la plus forte ?",
+      "c": [
+        "Entre 0 et 10 m",
+        "Entre 30 et 40 m",
+        "Entre 50 et 60 m",
+        "Elle est la même partout"
+      ],
+      "a": 0,
+      "e": "De 0 à 10 m la pression double (1 à 2 bars), donc le volume est divisé par deux. C’est la zone la plus risquée pour les oreilles et les poumons."
+    },
+    {
+      "d": 2,
+      "q": "Un plongeur consomme 20 L/min en surface. Combien consomme-t-il à 30 m ?",
+      "c": [
+        "80 L/min",
+        "60 L/min",
+        "40 L/min",
+        "120 L/min"
+      ],
+      "a": 0,
+      "e": "À 30 m on est à 4 bars, on consomme 4 fois plus : 80 L/min."
+    },
+    {
+      "d": 2,
+      "q": "Quelle est la pression absolue à 25 m de fond en mer ?",
+      "c": [
+        "3,5 bars",
+        "2,5 bars",
+        "25 bars",
+        "3 bars"
+      ],
+      "a": 0,
+      "e": "1 bar d’air + 2,5 bars d’eau = 3,5 bars."
+    },
+    {
+      "d": 2,
+      "q": "Quelle loi physique explique les pressions partielles des gaz ?",
+      "c": [
+        "Loi de Dalton",
+        "Loi de Mariotte",
+        "Loi de Henry",
+        "Loi de Charles"
+      ],
+      "a": 0,
+      "e": "Dalton : la pression partielle d’un gaz = pression absolue × sa proportion dans le mélange."
+    },
+    {
+      "d": 2,
+      "q": "Quelle loi explique la dissolution de l’azote dans le corps ?",
+      "c": [
+        "Loi de Henry",
+        "Loi de Dalton",
+        "Poussée d’Archimède",
+        "Loi de Mariotte"
+      ],
+      "a": 0,
+      "e": "Henry : la quantité de gaz dissoute dans un liquide dépend de la pression du gaz. C’est la base des accidents de désaturation."
+    },
+    {
+      "d": 2,
+      "q": "Quelle est la pression partielle d’oxygène de l’air à 40 m ?",
+      "c": [
+        "1,05 bar",
+        "0,84 bar",
+        "1,6 bar",
+        "2,1 bars"
+      ],
+      "a": 0,
+      "e": "5 bars × 0,21 = 1,05 bar."
+    },
+    {
+      "d": 2,
+      "q": "Quel gaz est responsable de l’essoufflement ?",
+      "c": [
+        "Le dioxyde de carbone (CO2)",
+        "L’azote",
+        "L’oxygène",
+        "L’argon"
+      ],
+      "a": 0,
+      "e": "L’essoufflement vient d’une accumulation de CO2 (hypercapnie), souvent à cause d’un effort ou d’une respiration trop courte."
+    },
+    {
+      "d": 2,
+      "q": "Quel gaz provoque la narcose quand on plonge à l’air ?",
+      "c": [
+        "L’azote",
+        "L’oxygène",
+        "Le CO2",
+        "La vapeur d’eau"
+      ],
+      "a": 0,
+      "e": "C’est l’azote sous pression qui a un effet narcotique."
+    },
+    {
+      "d": 2,
+      "q": "À partir de quelle profondeur la narcose peut-elle commencer à se faire sentir chez certains plongeurs ?",
+      "c": [
+        "Vers 30 m",
+        "Vers 10 m",
+        "Vers 60 m",
+        "Seulement après 100 m"
+      ],
+      "a": 0,
+      "e": "Ça dépend des gens et du jour, mais les premiers effets peuvent apparaître vers 30 m, et ils deviennent fréquents après 40 m."
+    },
+    {
+      "d": 2,
+      "q": "Quel est le barotraumatisme le plus fréquent en plongée ?",
+      "c": [
+        "Celui de l’oreille moyenne",
+        "Celui des sinus",
+        "Celui des dents",
+        "Celui de l’intestin"
+      ],
+      "a": 0,
+      "e": "L’oreille moyenne : c’est pour ça qu’on équilibre dès le début de la descente et souvent."
+    },
+    {
+      "d": 2,
+      "q": "Faut-il faire un Valsalva pendant la remontée ?",
+      "c": [
+        "Non, jamais",
+        "Oui, tous les 3 m",
+        "Oui, seulement au palier",
+        "Oui, si on a mal"
+      ],
+      "a": 0,
+      "e": "À la remontée l’air sort tout seul par les trompes. Un Valsalva en remontant peut provoquer un accident de l’oreille."
+    },
+    {
+      "d": 2,
+      "q": "La trompe d’Eustache relie l’oreille moyenne à :",
+      "c": [
+        "L’arrière de la gorge (rhinopharynx)",
+        "Les sinus frontaux",
+        "L’oreille externe",
+        "Le cerveau"
+      ],
+      "a": 0,
+      "e": "Elle relie l’oreille moyenne au rhinopharynx : c’est par là que passe l’air quand on équilibre."
+    },
+    {
+      "d": 2,
+      "q": "Selon les tables MN90, quelle est la vitesse de remontée jusqu’au premier palier ?",
+      "c": [
+        "15 à 17 m/min",
+        "6 m/min",
+        "9 m/min",
+        "30 m/min"
+      ],
+      "a": 0,
+      "e": "MN90 : 15 à 17 m/min jusqu’au premier palier, puis 6 m/min entre les paliers et vers la surface."
+    },
+    {
+      "d": 2,
+      "q": "Selon MN90, quelle est la vitesse de remontée entre les paliers et vers la surface ?",
+      "c": [
+        "6 m/min",
+        "15 m/min",
+        "1 m/min",
+        "10 m/min"
+      ],
+      "a": 0,
+      "e": "6 m/min, soit 30 secondes entre deux paliers espacés de 3 m."
+    },
+    {
+      "d": 2,
+      "q": "Avec les tables MN90, les paliers se font tous les :",
+      "c": [
+        "3 m",
+        "5 m",
+        "2 m",
+        "10 m"
+      ],
+      "a": 0,
+      "e": "Paliers à 3 m, 6 m, 9 m, etc."
+    },
+    {
+      "d": 2,
+      "q": "Que veut dire « ADD » en plongée ?",
+      "c": [
+        "Accident de désaturation",
+        "Alerte de décompression directe",
+        "Arrêt de descente",
+        "Azote dissous dangereux"
+      ],
+      "a": 0,
+      "e": "Accident de désaturation : des bulles d’azote se forment dans le corps pendant ou après la remontée."
+    },
+    {
+      "d": 2,
+      "q": "Comment traite-t-on un accident de désaturation ?",
+      "c": [
+        "En caisson hyperbare",
+        "Avec des antibiotiques",
+        "En replongeant tout de suite",
+        "Avec du repos à la maison"
+      ],
+      "a": 0,
+      "e": "Oxygène tout de suite sur place, puis recompression en caisson hyperbare (oxygénothérapie hyperbare)."
+    },
+    {
+      "d": 2,
+      "q": "Quel numéro appelle-t-on pour joindre le CROSS en mer depuis un portable ?",
+      "c": [
+        "196",
+        "15",
+        "18",
+        "3615"
+      ],
+      "a": 0,
+      "e": "Le 196 pour le CROSS (le 112 marche aussi). À la VHF, c’est le canal 16."
+    },
+    {
+      "d": 2,
+      "q": "En premiers secours, à quel débit donne-t-on l’oxygène au masque haute concentration ?",
+      "c": [
+        "15 L/min",
+        "2 L/min",
+        "50 L/min",
+        "5 L/min"
+      ],
+      "a": 0,
+      "e": "15 L/min, pour respirer de l’oxygène presque pur."
+    },
+    {
+      "d": 2,
+      "q": "Jusqu’à quelle profondeur un plongeur Niveau 2 peut-il plonger en autonomie ?",
+      "c": [
+        "20 m",
+        "40 m",
+        "12 m",
+        "60 m"
+      ],
+      "a": 0,
+      "e": "N2 = PA20 (autonome jusqu’à 20 m) et PE40 (encadré jusqu’à 40 m)."
+    },
+    {
+      "d": 2,
+      "q": "Jusqu’à quelle profondeur un plongeur Niveau 3 peut-il plonger en autonomie ?",
+      "c": [
+        "60 m",
+        "40 m",
+        "20 m",
+        "50 m"
+      ],
+      "a": 0,
+      "e": "N3 = PA60 : autonome jusqu’à 60 m, sous la responsabilité d’un directeur de plongée."
+    },
+    {
+      "d": 2,
+      "q": "Combien de plongeurs au maximum dans une palanquée en autonomie ?",
+      "c": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "a": 0,
+      "e": "Le Code du sport limite la palanquée autonome à 3 plongeurs."
+    },
+    {
+      "d": 2,
+      "q": "Quel niveau FFESSM correspond au Guide de Palanquée ?",
+      "c": [
+        "Niveau 4",
+        "Niveau 3",
+        "Niveau 2",
+        "MF1"
+      ],
+      "a": 0,
+      "e": "Le N4 est Guide de Palanquée (GP) : il peut encadrer des plongeurs en exploration."
+    },
+    {
+      "d": 2,
+      "q": "Qui est responsable de l’organisation des plongées sur le site ?",
+      "c": [
+        "Le directeur de plongée (DP)",
+        "Le pilote du bateau",
+        "Le plus ancien du club",
+        "Le serre-file"
+      ],
+      "a": 0,
+      "e": "Le DP organise la plongée, compose les palanquées et fixe les paramètres."
+    },
+    {
+      "d": 2,
+      "q": "Le TIV, c’est :",
+      "c": [
+        "L’inspection visuelle annuelle des bouteilles",
+        "Le test d’immersion des vêtements",
+        "Un type de détendeur",
+        "Le temps d’immersion validé"
+      ],
+      "a": 0,
+      "e": "Le TIV (inspection visuelle) se fait chaque année sur les bouteilles."
+    },
+    {
+      "d": 2,
+      "q": "Comment s’appelle le raccord du détendeur qui se visse dans le robinet ?",
+      "c": [
+        "DIN",
+        "Étrier",
+        "Octopus",
+        "Inflateur"
+      ],
+      "a": 0,
+      "e": "Le DIN se visse dans le robinet. L’étrier (INT) vient se serrer par-dessus."
+    },
+    {
+      "d": 2,
+      "q": "Une bouteille en aluminium presque vide a tendance à :",
+      "c": [
+        "Flotter (devenir positive)",
+        "Couler plus",
+        "Ne rien changer",
+        "Devenir plus lourde"
+      ],
+      "a": 0,
+      "e": "L’air consommé a un poids : une bouteille alu vide devient positive. Il faut prévoir du lest en plus."
+    },
+    {
+      "d": 2,
+      "q": "En eau douce, par rapport à la mer, il faut :",
+      "c": [
+        "Moins de lest",
+        "Plus de lest",
+        "Exactement le même lest",
+        "Plus d’air dans la stab"
+      ],
+      "a": 0,
+      "e": "L’eau douce est moins dense, on y flotte moins : il faut moins de plombs."
+    },
+    {
+      "d": 2,
+      "q": "Pourquoi une combinaison néoprène protège moins bien du froid en profondeur ?",
+      "c": [
+        "Le néoprène se comprime",
+        "L’eau y rentre plus",
+        "Le néoprène se dissout",
+        "Ça ne change rien"
+      ],
+      "a": 0,
+      "e": "Les bulles de gaz du néoprène s’écrasent avec la pression : la combinaison isole moins et flotte moins."
+    },
+    {
+      "d": 2,
+      "q": "Dans l’eau, le corps perd sa chaleur environ combien de fois plus vite que dans l’air ?",
+      "c": [
+        "Environ 25 fois",
+        "2 fois",
+        "100 fois",
+        "Pareil"
+      ],
+      "a": 0,
+      "e": "L’eau conduit la chaleur environ 25 fois mieux que l’air : on se refroidit très vite, même dans une eau tiède."
+    },
+    {
+      "d": 2,
+      "q": "La posidonie de Méditerranée, c’est :",
+      "c": [
+        "Une plante à fleurs",
+        "Une algue",
+        "Un corail mou",
+        "Une éponge"
+      ],
+      "a": 0,
+      "e": "Ce n’est pas une algue : c’est une vraie plante, avec des racines, des fleurs et des fruits (les « olives de mer »)."
+    },
+    {
+      "d": 2,
+      "q": "Combien de cœurs a une pieuvre ?",
+      "c": [
+        "3",
+        "1",
+        "2",
+        "8"
+      ],
+      "a": 0,
+      "e": "Deux cœurs pompent le sang vers les branchies, et un troisième l’envoie dans le reste du corps."
+    },
+    {
+      "d": 2,
+      "q": "Les nudibranches sont :",
+      "c": [
+        "Des mollusques",
+        "Des poissons",
+        "Des vers",
+        "Des crustacés"
+      ],
+      "a": 0,
+      "e": "Ce sont des mollusques gastéropodes sans coquille, souvent très colorés."
+    },
+    {
+      "d": 2,
+      "q": "La raie manta a-t-elle un dard venimeux ?",
+      "c": [
+        "Non",
+        "Oui, un seul",
+        "Oui, deux",
+        "Seulement les mâles"
+      ],
+      "a": 0,
+      "e": "Non : contrairement à la pastenague, la manta n’a pas de dard. Elle se nourrit de plancton."
+    },
+    {
+      "d": 2,
+      "q": "Le poisson-lion est une espèce invasive dans :",
+      "c": [
+        "Les Caraïbes et l’Atlantique ouest",
+        "La mer du Nord",
+        "Le lac Léman",
+        "L’océan Austral"
+      ],
+      "a": 0,
+      "e": "Il vient de l’Indo-Pacifique et il prolifère dans les Caraïbes, où il n’a presque pas de prédateurs."
+    },
+    {
+      "d": 2,
+      "q": "Comment soulage-t-on une piqûre de rascasse ou de vive ?",
+      "c": [
+        "Avec de l’eau chaude",
+        "Avec de la glace",
+        "Avec du vinaigre",
+        "En suçant le venin"
+      ],
+      "a": 0,
+      "e": "Le venin est détruit par la chaleur. On approche une source de chaleur de la piqûre, sans brûler la peau."
+    },
+    {
+      "d": 2,
+      "q": "Comment appelle-t-on la zone où la température de l’eau change brusquement ?",
+      "c": [
+        "La thermocline",
+        "L’halocline",
+        "La photocline",
+        "Le front chaud"
+      ],
+      "a": 0,
+      "e": "La thermocline : on passe d’un coup d’une eau chaude à une eau froide."
+    },
+    {
+      "d": 2,
+      "q": "On parle d’hypothermie quand la température du corps descend sous :",
+      "c": [
+        "35 °C",
+        "37 °C",
+        "30 °C",
+        "36,5 °C"
+      ],
+      "a": 0,
+      "e": "Hypothermie = température centrale sous 35 °C."
+    },
+    {
+      "d": 2,
+      "q": "Pourquoi est-il difficile de savoir d’où vient un son sous l’eau ?",
+      "c": [
+        "Le son y va environ 4 fois plus vite",
+        "Le son ne se propage pas dans l’eau",
+        "L’eau rend sourd",
+        "Le son est trop aigu"
+      ],
+      "a": 0,
+      "e": "Le son va à environ 1 500 m/s dans l’eau : le cerveau ne capte plus le décalage entre les deux oreilles."
+    },
+    {
+      "d": 2,
+      "q": "Avec un ordinateur de plongée, on fait en général un palier de sécurité de :",
+      "c": [
+        "3 min vers 3 à 5 m",
+        "10 min à 10 m",
+        "30 secondes en surface",
+        "1 min à 15 m"
+      ],
+      "a": 0,
+      "e": "Même sans palier obligatoire, on fait 3 min vers 3 à 5 m par précaution."
+    },
+    {
+      "d": 3,
+      "q": "À quelle profondeur l’air dépasse-t-il une PpO2 de 1,6 bar ?",
+      "c": [
+        "Environ 66 m",
+        "Environ 40 m",
+        "Environ 90 m",
+        "Environ 50 m"
+      ],
+      "a": 0,
+      "e": "1,6 / 0,21 ≈ 7,6 bars, soit environ 66 m. Au-delà, il y a un risque d’hyperoxie (crise convulsive)."
+    },
+    {
+      "d": 3,
+      "q": "Avec un Nitrox 32, quelle est la profondeur maximum pour une PpO2 de 1,4 bar ?",
+      "c": [
+        "33 m",
+        "40 m",
+        "28 m",
+        "45 m"
+      ],
+      "a": 0,
+      "e": "1,4 / 0,32 = 4,375 bars, soit 33,75 m : on arrondit à 33 m."
+    },
+    {
+      "d": 3,
+      "q": "Avec un Nitrox 32, quelle est la profondeur maximum pour une PpO2 de 1,6 bar ?",
+      "c": [
+        "40 m",
+        "33 m",
+        "50 m",
+        "36 m"
+      ],
+      "a": 0,
+      "e": "1,6 / 0,32 = 5 bars, donc 40 m."
+    },
+    {
+      "d": 3,
+      "q": "Quel est le meilleur pourcentage de Nitrox pour plonger à 30 m avec une PpO2 de 1,4 bar ?",
+      "c": [
+        "35 %",
+        "32 %",
+        "40 %",
+        "28 %"
+      ],
+      "a": 0,
+      "e": "1,4 / 4 bars = 0,35, donc un EAN35."
+    },
+    {
+      "d": 3,
+      "q": "Quelle est la pression partielle d’azote à 30 m quand on plonge à l’air ?",
+      "c": [
+        "3,16 bars",
+        "2,37 bars",
+        "4 bars",
+        "0,79 bar"
+      ],
+      "a": 0,
+      "e": "4 bars × 0,79 = 3,16 bars."
+    },
+    {
+      "d": 3,
+      "q": "Bouteille de 15 L à 200 bars, réserve de 50 bars, consommation de 20 L/min en surface. Combien de temps au fond à 20 m ?",
+      "c": [
+        "Environ 37 min",
+        "Environ 56 min",
+        "Environ 25 min",
+        "Environ 75 min"
+      ],
+      "a": 0,
+      "e": "150 bars × 15 L = 2 250 L disponibles. À 20 m (3 bars) on consomme 60 L/min, donc 2 250 / 60 ≈ 37 min."
+    },
+    {
+      "d": 3,
+      "q": "Un objet de 40 kg qui fait 30 L, en eau douce. Quel est son poids apparent ?",
+      "c": [
+        "10 kg",
+        "40 kg",
+        "30 kg",
+        "70 kg"
+      ],
+      "a": 0,
+      "e": "Archimède : il déplace 30 L d’eau, donc 30 kg de poussée. 40 − 30 = 10 kg."
+    },
+    {
+      "d": 3,
+      "q": "Pour remonter une ancre de 25 kg (poids apparent) avec un parachute, il faut au moins :",
+      "c": [
+        "25 L d’air dans le parachute",
+        "2,5 L",
+        "250 L",
+        "12,5 L"
+      ],
+      "a": 0,
+      "e": "Chaque litre d’air donne environ 1 kg de portance. Attention : le parachute se dilate en remontant."
+    },
+    {
+      "d": 3,
+      "q": "Dans un lac à 2 000 m d’altitude, la pression atmosphérique est d’environ :",
+      "c": [
+        "0,8 bar",
+        "1 bar",
+        "0,5 bar",
+        "1,2 bar"
+      ],
+      "a": 0,
+      "e": "Environ 0,8 bar. Il faut des tables ou un ordinateur réglés pour l’altitude."
+    },
+    {
+      "d": 3,
+      "q": "Avec MN90, un intervalle de moins de 15 min entre deux plongées donne :",
+      "c": [
+        "Une plongée consécutive",
+        "Une plongée successive",
+        "Une plongée simple",
+        "Une interdiction de replonger"
+      ],
+      "a": 0,
+      "e": "Moins de 15 min : plongée consécutive (on additionne les temps et on garde la profondeur la plus grande). Entre 15 min et 12 h : plongée successive."
+    },
+    {
+      "d": 3,
+      "q": "Avec MN90, au bout de combien de temps une nouvelle plongée est-elle considérée comme simple ?",
+      "c": [
+        "Plus de 12 h",
+        "Plus de 6 h",
+        "Plus de 24 h",
+        "Plus de 2 h"
+      ],
+      "a": 0,
+      "e": "Après plus de 12 h d’intervalle, on ne tient plus compte de l’azote résiduel."
+    },
+    {
+      "d": 3,
+      "q": "Sur la peau, comment appelle-t-on les signes cutanés d’un accident de désaturation ?",
+      "c": [
+        "Puces et moutons",
+        "Taches de Bert",
+        "Cloques de Henry",
+        "Rougeurs de Dalton"
+      ],
+      "a": 0,
+      "e": "Les puces (démangeaisons) et les moutons (marbrures sur la peau)."
+    },
+    {
+      "d": 3,
+      "q": "Les « bends », ce sont des accidents de désaturation qui touchent :",
+      "c": [
+        "Les articulations et les muscles",
+        "Le cerveau",
+        "Les oreilles",
+        "Les poumons"
+      ],
+      "a": 0,
+      "e": "Bends = ADD ostéo-arthro-musculaire : douleurs aux articulations, souvent l’épaule ou le genou."
+    },
+    {
+      "d": 3,
+      "q": "Quelle anomalie cardiaque augmente le risque d’accident de désaturation ?",
+      "c": [
+        "Le foramen ovale perméable (FOP)",
+        "L’arythmie sinusale",
+        "Le souffle au cœur bénin",
+        "La bradycardie du sportif"
+      ],
+      "a": 0,
+      "e": "Le FOP peut laisser passer des bulles de la circulation veineuse vers la circulation artérielle (embolie paradoxale)."
+    },
+    {
+      "d": 3,
+      "q": "Quelle manœuvre d’équilibrage utilise la langue comme un piston, glotte fermée ?",
+      "c": [
+        "Frenzel",
+        "Valsalva",
+        "Toynbee",
+        "BTV"
+      ],
+      "a": 0,
+      "e": "Le Frenzel : nez pincé, la langue pousse l’air vers les trompes. Plus doux que le Valsalva."
+    },
+    {
+      "d": 3,
+      "q": "Le vertige alternobarique survient le plus souvent :",
+      "c": [
+        "À la remontée",
+        "Au fond",
+        "Au début de la descente",
+        "Après la plongée"
+      ],
+      "a": 0,
+      "e": "Les deux oreilles ne se décompressent pas en même temps : la différence de pression entre elles donne un vertige."
+    },
+    {
+      "d": 3,
+      "q": "Quel gaz toxique peut contaminer l’air si le compresseur aspire des gaz d’échappement ?",
+      "c": [
+        "Le monoxyde de carbone (CO)",
+        "L’hélium",
+        "L’argon",
+        "L’ozone"
+      ],
+      "a": 0,
+      "e": "Le CO est inodore et toxique, et ses effets sont multipliés par la pression."
+    },
+    {
+      "d": 3,
+      "q": "En France, de quelle couleur est l’ogive d’une bouteille d’oxygène pur ?",
+      "c": [
+        "Blanche",
+        "Verte",
+        "Noire",
+        "Jaune"
+      ],
+      "a": 0,
+      "e": "Norme EN 1089-3 : ogive blanche pour l’oxygène."
+    },
+    {
+      "d": 3,
+      "q": "Quelle limite le Code du sport fixe-t-il pour la plongée à l’air en France ?",
+      "c": [
+        "60 m",
+        "40 m",
+        "50 m",
+        "Pas de limite"
+      ],
+      "a": 0,
+      "e": "60 m maximum à l’air (avec une tolérance jusqu’à 65 m dans certains cas encadrés)."
+    },
+    {
+      "d": 3,
+      "q": "À quel niveau d’encadrement correspond le MF1 ?",
+      "c": [
+        "E3",
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "a": 0,
+      "e": "MF1 = E3, MF2 = E4. L’initiateur, c’est E1/E2."
+    },
+    {
+      "d": 3,
+      "q": "Quel gaz ajoute-t-on au Trimix pour réduire la narcose en profondeur ?",
+      "c": [
+        "L’hélium",
+        "L’argon",
+        "L’hydrogène",
+        "Le néon"
+      ],
+      "a": 0,
+      "e": "L’hélium n’est presque pas narcotique : il remplace une partie de l’azote."
+    },
+    {
+      "d": 3,
+      "q": "À quelle pression relative environ sort l’air du premier étage du détendeur ?",
+      "c": [
+        "Environ 9 bars au-dessus de la pression ambiante",
+        "1 bar",
+        "50 bars",
+        "La même que la bouteille"
+      ],
+      "a": 0,
+      "e": "La moyenne pression est d’environ 8 à 10 bars au-dessus de la pression ambiante."
+    },
+    {
+      "d": 3,
+      "q": "Quel algorithme de décompression est historiquement associé aux ordinateurs Suunto ?",
+      "c": [
+        "RGBM",
+        "VPM-B",
+        "DCIEM",
+        "MN90"
+      ],
+      "a": 0,
+      "e": "Suunto utilise depuis longtemps le RGBM (Reduced Gradient Bubble Model). Les modèles récents proposent aussi Bühlmann."
+    },
+    {
+      "d": 3,
+      "q": "Le mot « atoll » vient de quelle langue ?",
+      "c": [
+        "Le divehi (Maldives)",
+        "Le polynésien",
+        "Le malgache",
+        "Le hawaïen"
+      ],
+      "a": 0,
+      "e": "Il vient du divehi, la langue des Maldives (« atholhu »)."
+    },
+    {
+      "d": 3,
+      "q": "Quel est le poisson osseux le plus lourd du monde ?",
+      "c": [
+        "Le poisson-lune (môle)",
+        "Le mérou géant",
+        "Le marlin bleu",
+        "Le thon rouge"
+      ],
+      "a": 0,
+      "e": "Le poisson-lune (Mola) peut dépasser 2 tonnes."
+    },
+    {
+      "d": 3,
+      "q": "Qui a conçu avec Cousteau le détendeur moderne en 1943 ?",
+      "c": [
+        "Émile Gagnan",
+        "Yves Le Prieur",
+        "Paul Bert",
+        "Philippe Tailliez"
+      ],
+      "a": 0,
+      "e": "Émile Gagnan, ingénieur chez Air Liquide : c’est le détendeur Cousteau-Gagnan."
+    },
+    {
+      "d": 3,
+      "q": "La perte de contrôle moteur d’un apnéiste juste avant la syncope s’appelle :",
+      "c": [
+        "La samba",
+        "Le tango",
+        "Le flamenco",
+        "La valse"
+      ],
+      "a": 0,
+      "e": "La « samba » : des tremblements et des mouvements non contrôlés, signe d’une hypoxie sévère."
+    },
+    {
+      "d": 3,
+      "q": "Pourquoi l’hyperventilation avant une apnée est-elle dangereuse ?",
+      "c": [
+        "Elle retarde l’envie de respirer et favorise la syncope",
+        "Elle donne une narcose",
+        "Elle provoque un ADD",
+        "Elle gèle les poumons"
+      ],
+      "a": 0,
+      "e": "Elle fait baisser le CO2, donc l’alerte de respirer arrive trop tard : l’oxygène peut manquer avant (syncope)."
+    },
+    {
+      "d": 3,
+      "q": "Comment appelle-t-on la zone où la salinité de l’eau change brusquement ?",
+      "c": [
+        "L’halocline",
+        "La thermocline",
+        "La pycnocline thermique",
+        "La chimiocline"
+      ],
+      "a": 0,
+      "e": "L’halocline, très visible dans les cénotes, où l’eau douce flotte sur l’eau salée."
+    },
+    {
+      "d": 4,
+      "q": "Une bouteille est gonflée à 200 bars à 50 °C. Quelle pression aura-t-elle une fois refroidie à 15 °C ?",
+      "c": [
+        "Environ 178 bars",
+        "Environ 160 bars",
+        "Environ 190 bars",
+        "Environ 60 bars"
+      ],
+      "a": 0,
+      "e": "Loi de Charles : P2 = 200 × 288 / 323 ≈ 178 bars. On calcule toujours en kelvins."
+    },
+    {
+      "d": 4,
+      "q": "Quelle est la profondeur équivalente air (PEA) d’un Nitrox 36 à 30 m ?",
+      "c": [
+        "Environ 22 m",
+        "Environ 30 m",
+        "Environ 18 m",
+        "Environ 26 m"
+      ],
+      "a": 0,
+      "e": "PpN2 = 4 × 0,64 = 2,56 bars. 2,56 / 0,79 ≈ 3,24 bars, soit environ 22 m."
+    },
+    {
+      "d": 4,
+      "q": "Combien de compartiments le modèle des tables MN90 utilise-t-il ?",
+      "c": [
+        "12",
+        "16",
+        "9",
+        "6"
+      ],
+      "a": 0,
+      "e": "12 compartiments, avec des périodes de 5 à 120 min."
+    },
+    {
+      "d": 4,
+      "q": "Dans le modèle MN90, quelle est la période du compartiment le plus lent ?",
+      "c": [
+        "120 min",
+        "240 min",
+        "60 min",
+        "635 min"
+      ],
+      "a": 0,
+      "e": "Les compartiments vont de 5 à 120 min."
+    },
+    {
+      "d": 4,
+      "q": "Combien de compartiments a le modèle Bühlmann ZH-L16 ?",
+      "c": [
+        "16",
+        "12",
+        "8",
+        "24"
+      ],
+      "a": 0,
+      "e": "Le chiffre est dans le nom : ZH-L16 = 16 compartiments."
+    },
+    {
+      "d": 4,
+      "q": "Avec des gradient factors 30/85, que fixe le « 30 » ?",
+      "c": [
+        "La profondeur du premier palier (GF bas)",
+        "La sursaturation acceptée en surface",
+        "Le pourcentage d’oxygène",
+        "La vitesse de remontée"
+      ],
+      "a": 0,
+      "e": "Le GF bas règle la profondeur du premier palier. Le GF haut (85) règle la sursaturation tolérée en arrivant en surface."
+    },
+    {
+      "d": 4,
+      "q": "Qui a établi les premières tables de décompression, en 1908 ?",
+      "c": [
+        "John Scott Haldane",
+        "Paul Bert",
+        "Albert Bühlmann",
+        "Jacques-Yves Cousteau"
+      ],
+      "a": 0,
+      "e": "Haldane, pour la Royal Navy, avec le modèle de compartiments et le rapport de sursaturation critique."
+    },
+    {
+      "d": 4,
+      "q": "L’effet Paul Bert, c’est :",
+      "c": [
+        "La toxicité de l’oxygène sur le système nerveux (convulsions)",
+        "La toxicité pulmonaire de l’oxygène",
+        "La narcose à l’azote",
+        "Le syndrome nerveux des hautes pressions"
+      ],
+      "a": 0,
+      "e": "Paul Bert = hyperoxie neurologique, aiguë. La toxicité pulmonaire, plus lente, c’est l’effet Lorrain Smith."
+    },
+    {
+      "d": 4,
+      "q": "L’effet Lorrain Smith désigne :",
+      "c": [
+        "La toxicité pulmonaire de l’oxygène",
+        "La crise convulsive hyperoxique",
+        "L’essoufflement",
+        "La narcose à l’hélium"
+      ],
+      "a": 0,
+      "e": "C’est une toxicité qui arrive après une exposition longue à une PpO2 élevée, même modérée (oxygénothérapie, longues décompressions)."
+    },
+    {
+      "d": 4,
+      "q": "Que veut dire « BTV » pour l’équilibrage des oreilles ?",
+      "c": [
+        "Béance tubaire volontaire",
+        "Blocage tympanique valvulaire",
+        "Bascule de la trompe vélaire",
+        "Balancement thoraco-vocal"
+      ],
+      "a": 0,
+      "e": "La BTV : on ouvre les trompes d’Eustache avec les muscles du palais, sans souffler et sans se pincer le nez."
+    },
+    {
+      "d": 4,
+      "q": "Le mérou brun de Méditerranée est hermaphrodite :",
+      "c": [
+        "Protogyne : femelle puis mâle",
+        "Protandre : mâle puis femelle",
+        "Simultané : les deux en même temps",
+        "Il n’est pas hermaphrodite"
+      ],
+      "a": 0,
+      "e": "Il naît femelle et devient mâle vers 10-12 ans. Les gros mérous sont donc des mâles."
+    },
+    {
+      "d": 4,
+      "q": "Pourquoi le sang de la pieuvre est-il bleu ?",
+      "c": [
+        "Il transporte l’oxygène avec de l’hémocyanine, à base de cuivre",
+        "Il contient de l’hémoglobine froide",
+        "Il est plein de plancton",
+        "Il absorbe le bleu de la mer"
+      ],
+      "a": 0,
+      "e": "L’hémocyanine contient du cuivre : elle devient bleue quand elle porte de l’oxygène."
+    },
+    {
+      "d": 4,
+      "q": "Quel est le record de profondeur en plongée bouteille (circuit ouvert) homologué par Guinness ?",
+      "c": [
+        "Environ 332 m (Ahmed Gabr, 2014)",
+        "Environ 214 m",
+        "Environ 534 m",
+        "Environ 701 m"
+      ],
+      "a": 0,
+      "e": "Ahmed Gabr, en mer Rouge, en 2014 : 332,35 m. La descente a pris environ 12 min et la remontée près de 14 h."
+    },
+    {
+      "d": 4,
+      "q": "Selon la « loi de Martini », la narcose équivaut à peu près à :",
+      "c": [
+        "Un martini tous les 10 m après 30 m",
+        "Un martini par plongée",
+        "Un martini tous les 3 m",
+        "Un martini par bar de pression partielle d’O2"
+      ],
+      "a": 0,
+      "e": "C’est une image humoristique, mais elle parle : plus on descend, plus on est « ivre »."
+    },
+    {
+      "d": 4,
+      "q": "En dessous de quelle PpO2 parle-t-on d’hypoxie (cours FFESSM) ?",
+      "c": [
+        "0,17 bar",
+        "0,5 bar",
+        "0,05 bar",
+        "0,21 bar"
+      ],
+      "a": 0,
+      "e": "Le seuil d’hypoxie retenu dans les cours FFESSM est 0,17 bar. Ça compte surtout pour les mélanges pauvres en oxygène, à faible profondeur."
+    },
+    {
+      "d": 4,
+      "q": "Dans le modèle de Haldane, quel rapport de sursaturation critique est retenu ?",
+      "c": [
+        "2 pour 1",
+        "1,1 pour 1",
+        "5 pour 1",
+        "10 pour 1"
+      ],
+      "a": 0,
+      "e": "Haldane estimait qu’on pouvait remonter sans risque tant que la pression ne baissait pas de plus de moitié (rapport 2:1)."
+    },
+    {
+      "d": 4,
+      "q": "Quel syndrome apparaît dans les très grandes profondeurs à l’hélium (au-delà d’environ 150 m) ?",
+      "c": [
+        "Le SNHP (syndrome nerveux des hautes pressions)",
+        "La narcose à l’hélium",
+        "L’effet Lorrain Smith",
+        "Le syndrome de Haldane"
+      ],
+      "a": 0,
+      "e": "Le SNHP donne des tremblements et des troubles nerveux. Il est dû à la pression elle-même, pas à la narcose."
+    },
+    {
+      "d": 3,
+      "q": "À quelle vitesse le son se propage-t-il environ dans l’eau de mer ?",
+      "c": [
+        "1 500 m/s",
+        "340 m/s",
+        "3 000 m/s",
+        "150 m/s"
+      ],
+      "a": 0,
+      "e": "Environ 1 500 m/s, contre 340 m/s dans l’air."
+    },
+    {
+      "d": 2,
+      "q": "Sous l’eau, une lampe fait apparaître les couleurs parce que :",
+      "c": [
+        "Elle apporte du rouge que l’eau a absorbé",
+        "Elle change la réfraction",
+        "Elle chauffe l’eau",
+        "Elle fait fuir le plancton bleu"
+      ],
+      "a": 0,
+      "e": "Sur une courte distance, la lumière de la lampe n’a pas eu le temps de perdre ses rouges."
+    },
+    {
+      "d": 4,
+      "q": "Avec MN90, si on a fait un palier à 6 m, combien de temps remonte-t-on de 3 m vers la surface ?",
+      "c": [
+        "30 secondes",
+        "3 minutes",
+        "10 secondes",
+        "1 minute"
+      ],
+      "a": 0,
+      "e": "3 m à 6 m/min = 30 secondes."
+    },
+    {
+      "d": 4,
+      "q": "Qui a inventé le joint torique (O-ring), qu’on retrouve sur les robinets et les détendeurs ?",
+      "c": [
+        "Niels Christensen",
+        "Émile Gagnan",
+        "Hans Hass",
+        "Auguste Piccard"
+      ],
+      "a": 0,
+      "e": "Niels Christensen, mécanicien danois émigré aux États-Unis, a breveté le joint torique en 1937."
+    }
+  ],
+  "updatedAt": 0
+}

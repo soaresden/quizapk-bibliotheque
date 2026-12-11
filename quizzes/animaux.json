@@ -1,0 +1,740 @@
+{
+  "format": 1,
+  "id": "animaux",
+  "title": "Le monde animal",
+  "emoji": "🦁",
+  "description": "60 questions sur les mammifères, les oiseaux, les insectes et la vie marine, des classiques aux curiosités.",
+  "theme": "jungle",
+  "timeLimit": 20,
+  "levelIcons": [
+    "🐣",
+    "🦊",
+    "🐊",
+    "🦑"
+  ],
+  "logo": "patte",
+  "music": "auto",
+  "lang": "fr",
+  "questions": [
+    {
+      "d": 1,
+      "q": "Quel est le plus grand animal du monde ?",
+      "c": [
+        "La baleine bleue",
+        "L’éléphant d’Afrique",
+        "Le requin-baleine",
+        "La girafe"
+      ],
+      "a": 0,
+      "e": "Elle peut dépasser 30 m de long et peser plus de 150 tonnes."
+    },
+    {
+      "d": 1,
+      "q": "Combien de pattes a une araignée ?",
+      "c": [
+        "8",
+        "6",
+        "10",
+        "4"
+      ],
+      "a": 0,
+      "e": "Les insectes ont 6 pattes : l’araignée n’est donc pas un insecte, mais un arachnide."
+    },
+    {
+      "d": 1,
+      "q": "Quel animal est surnommé le « roi des animaux » ?",
+      "c": [
+        "Le lion",
+        "Le tigre",
+        "L’éléphant",
+        "L’aigle"
+      ],
+      "a": 0,
+      "e": "Chez les lions, ce sont pourtant surtout les lionnes qui chassent !"
+    },
+    {
+      "d": 1,
+      "q": "De quoi se nourrit principalement le panda géant ?",
+      "c": [
+        "De bambou",
+        "D’eucalyptus",
+        "De poissons",
+        "De fruits"
+      ],
+      "a": 0,
+      "e": "Le bambou étant peu nourrissant, le panda passe une grande partie de sa journée à manger."
+    },
+    {
+      "d": 1,
+      "q": "Quel est l’animal terrestre le plus rapide ?",
+      "c": [
+        "Le guépard",
+        "Le lion",
+        "Le lièvre",
+        "Le cheval"
+      ],
+      "a": 0,
+      "e": "Le guépard dépasse les 100 km/h, mais seulement sur de courtes distances."
+    },
+    {
+      "d": 1,
+      "q": "Comment appelle-t-on le petit de la vache ?",
+      "c": [
+        "Le veau",
+        "Le poulain",
+        "L’agneau",
+        "Le chevreau"
+      ],
+      "a": 0,
+      "e": "Le poulain est le petit du cheval, l’agneau celui du mouton, le chevreau celui de la chèvre."
+    },
+    {
+      "d": 1,
+      "q": "Quel oiseau incapable de voler vit en Antarctique ?",
+      "c": [
+        "Le manchot",
+        "Le pingouin",
+        "L’autruche",
+        "Le macareux"
+      ],
+      "a": 0,
+      "e": "Les pingouins vivent dans l’hémisphère Nord et savent voler, contrairement aux manchots."
+    },
+    {
+      "d": 1,
+      "q": "Lequel de ces animaux est un mammifère capable de voler ?",
+      "c": [
+        "La chauve-souris",
+        "Le colibri",
+        "Le lémurien",
+        "La loutre"
+      ],
+      "a": 0,
+      "e": "La chauve-souris est le seul mammifère capable de vrai vol : ses ailes sont des mains géantes."
+    },
+    {
+      "d": 1,
+      "q": "Quel animal est célèbre pour changer de couleur ?",
+      "c": [
+        "Le caméléon",
+        "Le crocodile",
+        "L’iguane",
+        "Le koala"
+      ],
+      "a": 0,
+      "e": "Le caméléon change de couleur surtout pour communiquer et selon son humeur ou la température."
+    },
+    {
+      "d": 1,
+      "q": "Sur quel continent vit le kangourou à l’état sauvage ?",
+      "c": [
+        "L’Océanie",
+        "L’Afrique",
+        "L’Amérique du Sud",
+        "L’Asie"
+      ],
+      "a": 0,
+      "e": "Le petit kangourou grandit plusieurs mois bien au chaud dans la poche de sa mère."
+    },
+    {
+      "d": 1,
+      "q": "Que fabriquent les abeilles ?",
+      "c": [
+        "Du miel",
+        "De la soie",
+        "Du sirop d’érable",
+        "De la confiture"
+      ],
+      "a": 0,
+      "e": "Elles le fabriquent à partir du nectar des fleurs et le stockent dans les alvéoles de la ruche."
+    },
+    {
+      "d": 1,
+      "q": "Quel est l’animal le plus haut du monde ?",
+      "c": [
+        "La girafe",
+        "L’éléphant",
+        "L’autruche",
+        "Le chameau"
+      ],
+      "a": 0,
+      "e": "Une girafe adulte peut dépasser 5 m de haut, de quoi brouter la cime des arbres."
+    },
+    {
+      "d": 1,
+      "q": "Comment appelle-t-on la transformation de la chenille en papillon ?",
+      "c": [
+        "La métamorphose",
+        "La mue",
+        "L’hibernation",
+        "La migration"
+      ],
+      "a": 0,
+      "e": "Entre les deux, la chenille s’enferme dans une chrysalide pour se transformer."
+    },
+    {
+      "d": 1,
+      "q": "Quel est le cri du loup ?",
+      "c": [
+        "Il hurle",
+        "Il barrit",
+        "Il brame",
+        "Il rugit"
+      ],
+      "a": 0,
+      "e": "L’éléphant barrit, le cerf brame et le lion rugit."
+    },
+    {
+      "d": 1,
+      "q": "À quelle famille appartient le dauphin ?",
+      "c": [
+        "Les mammifères",
+        "Les poissons",
+        "Les reptiles",
+        "Les amphibiens"
+      ],
+      "a": 0,
+      "e": "Le dauphin respire de l’air et allaite ses petits, comme nous."
+    },
+    {
+      "d": 2,
+      "q": "Combien de cœurs possède une pieuvre ?",
+      "c": [
+        "3",
+        "1",
+        "2",
+        "8"
+      ],
+      "a": 0,
+      "e": "Deux cœurs envoient le sang vers les branchies, le troisième vers le reste du corps."
+    },
+    {
+      "d": 2,
+      "q": "Lequel de ces mammifères pond des œufs ?",
+      "c": [
+        "L’ornithorynque",
+        "Le castor",
+        "La loutre",
+        "Le koala"
+      ],
+      "a": 0,
+      "e": "Avec les échidnés, l’ornithorynque fait partie des rares mammifères qui pondent."
+    },
+    {
+      "d": 2,
+      "q": "Quel est le plus grand oiseau du monde ?",
+      "c": [
+        "L’autruche",
+        "L’émeu",
+        "Le condor des Andes",
+        "L’albatros"
+      ],
+      "a": 0,
+      "e": "L’autruche peut dépasser 2,5 m et pond les plus gros œufs du monde des oiseaux."
+    },
+    {
+      "d": 2,
+      "q": "Quel est le plus petit oiseau du monde ?",
+      "c": [
+        "Le colibri d’Hélène",
+        "Le roitelet",
+        "La mésange bleue",
+        "Le moineau"
+      ],
+      "a": 0,
+      "e": "Ce colibri de Cuba mesure environ 5 à 6 cm et pèse à peine 2 grammes."
+    },
+    {
+      "d": 2,
+      "q": "Combien de bosses a un dromadaire ?",
+      "c": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "a": 0,
+      "e": "Le dromadaire en a une, le chameau de Bactriane en a deux."
+    },
+    {
+      "d": 2,
+      "q": "Comment appelle-t-on un animal qui mange de tout ?",
+      "c": [
+        "Omnivore",
+        "Herbivore",
+        "Carnivore",
+        "Insectivore"
+      ],
+      "a": 0,
+      "e": "L’ours brun, le cochon ou l’humain sont omnivores."
+    },
+    {
+      "d": 2,
+      "q": "Quel est le plus grand félin du monde ?",
+      "c": [
+        "Le tigre",
+        "Le lion",
+        "Le jaguar",
+        "Le léopard"
+      ],
+      "a": 0,
+      "e": "Le tigre de Sibérie peut dépasser 3 m de long, queue comprise."
+    },
+    {
+      "d": 2,
+      "q": "Quel animal fabrique la soie utilisée pour les tissus ?",
+      "c": [
+        "Le ver à soie",
+        "L’abeille",
+        "La fourmi",
+        "La coccinelle"
+      ],
+      "a": 0,
+      "e": "Le ver à soie est la chenille d’un papillon, le bombyx du mûrier."
+    },
+    {
+      "d": 2,
+      "q": "Quel poisson est célèbre pour remonter les rivières pour se reproduire ?",
+      "c": [
+        "Le saumon",
+        "Le thon",
+        "La sardine",
+        "Le maquereau"
+      ],
+      "a": 0,
+      "e": "Le saumon retrouve la rivière où il est né, parfois après des années en mer."
+    },
+    {
+      "d": 2,
+      "q": "Comment s’appelle la femelle du cerf ?",
+      "c": [
+        "La biche",
+        "La chevrette",
+        "La laie",
+        "La hase"
+      ],
+      "a": 0,
+      "e": "La chevrette est la femelle du chevreuil, la laie celle du sanglier, la hase celle du lièvre."
+    },
+    {
+      "d": 2,
+      "q": "Quel animal construit des barrages sur les rivières ?",
+      "c": [
+        "Le castor",
+        "La loutre",
+        "Le ragondin",
+        "Le hérisson"
+      ],
+      "a": 0,
+      "e": "Avec ses dents qui poussent toute sa vie, le castor abat des arbres pour bâtir barrages et huttes."
+    },
+    {
+      "d": 2,
+      "q": "Lequel de ces animaux est un reptile ?",
+      "c": [
+        "La tortue",
+        "La grenouille",
+        "La salamandre",
+        "Le triton"
+      ],
+      "a": 0,
+      "e": "Grenouille, salamandre et triton sont des amphibiens : leurs petits naissent dans l’eau."
+    },
+    {
+      "d": 2,
+      "q": "Quel est le plus grand poisson du monde ?",
+      "c": [
+        "Le requin-baleine",
+        "Le grand requin blanc",
+        "La raie manta",
+        "L’espadon"
+      ],
+      "a": 0,
+      "e": "Ce géant peut dépasser 12 m, mais il est inoffensif : il se nourrit de plancton."
+    },
+    {
+      "d": 2,
+      "q": "Que mange principalement le koala ?",
+      "c": [
+        "Des feuilles d’eucalyptus",
+        "Du bambou",
+        "Des insectes",
+        "Des fruits"
+      ],
+      "a": 0,
+      "e": "Ces feuilles sont peu nourrissantes : le koala dort une grande partie de la journée."
+    },
+    {
+      "d": 2,
+      "q": "Combien de bras a une étoile de mer commune ?",
+      "c": [
+        "5",
+        "4",
+        "6",
+        "8"
+      ],
+      "a": 0,
+      "e": "Certaines espèces en ont bien plus, et une étoile de mer peut faire repousser un bras perdu."
+    },
+    {
+      "d": 3,
+      "q": "Combien de temps dure la gestation d’une éléphante ?",
+      "c": [
+        "Environ 22 mois",
+        "Environ 9 mois",
+        "Environ 12 mois",
+        "Environ 4 ans"
+      ],
+      "a": 0,
+      "e": "C’est la plus longue gestation des mammifères terrestres."
+    },
+    {
+      "d": 3,
+      "q": "De quelle couleur est la peau de l’ours polaire ?",
+      "c": [
+        "Noire",
+        "Blanche",
+        "Rose",
+        "Jaune"
+      ],
+      "a": 0,
+      "e": "Sous ses poils transparents, sa peau noire absorbe la chaleur du soleil."
+    },
+    {
+      "d": 3,
+      "q": "Quel mammifère marin est surnommé la « licorne des mers » ?",
+      "c": [
+        "Le narval",
+        "Le béluga",
+        "L’orque",
+        "Le morse"
+      ],
+      "a": 0,
+      "e": "Sa « corne » est en réalité une dent torsadée qui peut dépasser 2 m."
+    },
+    {
+      "d": 3,
+      "q": "En combien de poches est divisé l’estomac d’une vache ?",
+      "c": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "a": 0,
+      "e": "La panse, le bonnet, le feuillet et la caillette : de quoi bien digérer l’herbe."
+    },
+    {
+      "d": 3,
+      "q": "De quoi se nourrit principalement la baleine bleue ?",
+      "c": [
+        "De krill",
+        "De phoques",
+        "De thons",
+        "De calmars géants"
+      ],
+      "a": 0,
+      "e": "Le plus gros animal du monde se nourrit de minuscules crustacés, avalés par tonnes."
+    },
+    {
+      "d": 3,
+      "q": "Quel insecte « danse » pour indiquer à ses congénères où trouver des fleurs ?",
+      "c": [
+        "L’abeille",
+        "La fourmi",
+        "Le papillon",
+        "La guêpe"
+      ],
+      "a": 0,
+      "e": "Karl von Frisch a décrypté cette danse, ce qui lui a valu le prix Nobel en 1973."
+    },
+    {
+      "d": 3,
+      "q": "Quelle est la particularité de l’hippocampe mâle ?",
+      "c": [
+        "C’est lui qui porte les œufs",
+        "Il change de couleur la nuit",
+        "Il vit hors de l’eau",
+        "Il n’a pas de nageoires"
+      ],
+      "a": 0,
+      "e": "La femelle dépose ses œufs dans la poche ventrale du mâle, qui « accouche » des petits."
+    },
+    {
+      "d": 3,
+      "q": "Quel félin ne peut pas rentrer complètement ses griffes ?",
+      "c": [
+        "Le guépard",
+        "Le lion",
+        "Le tigre",
+        "Le lynx"
+      ],
+      "a": 0,
+      "e": "Ses griffes toujours sorties l’aident à accrocher le sol, comme des crampons, quand il sprinte."
+    },
+    {
+      "d": 3,
+      "q": "Quel singe est l’un des plus proches parents de l’être humain ?",
+      "c": [
+        "Le chimpanzé",
+        "Le gorille",
+        "L’orang-outan",
+        "Le gibbon"
+      ],
+      "a": 0,
+      "e": "Avec le bonobo, le chimpanzé partage près de 99 % de notre ADN."
+    },
+    {
+      "d": 3,
+      "q": "Quel poisson peut se gonfler comme un ballon pour effrayer ses prédateurs ?",
+      "c": [
+        "Le poisson-globe",
+        "Le poisson-clown",
+        "Le mérou",
+        "Le barracuda"
+      ],
+      "a": 0,
+      "e": "Certains poissons-globes contiennent un poison très puissant, la tétrodotoxine."
+    },
+    {
+      "d": 3,
+      "q": "Quel est le plus grand lézard du monde ?",
+      "c": [
+        "Le dragon de Komodo",
+        "L’iguane vert",
+        "Le varan du Nil",
+        "Le gecko"
+      ],
+      "a": 0,
+      "e": "Ce varan indonésien peut dépasser 3 m et peser plus de 70 kg."
+    },
+    {
+      "d": 3,
+      "q": "Lequel de ces animaux chasse grâce à l’écholocation ?",
+      "c": [
+        "Le dauphin",
+        "Le requin",
+        "La tortue de mer",
+        "La raie"
+      ],
+      "a": 0,
+      "e": "Il émet des clics et écoute leur écho pour repérer ses proies, comme les chauves-souris."
+    },
+    {
+      "d": 3,
+      "q": "Comment s’appelle le petit du lièvre ?",
+      "c": [
+        "Le levraut",
+        "Le lapereau",
+        "Le faon",
+        "Le chevreau"
+      ],
+      "a": 0,
+      "e": "Le lapereau est le petit du lapin, le faon celui du cerf ou du chevreuil."
+    },
+    {
+      "d": 3,
+      "q": "À quoi les flamants roses doivent-ils leur couleur ?",
+      "c": [
+        "À leur alimentation",
+        "Au soleil",
+        "À l’eau salée",
+        "À la saison des amours"
+      ],
+      "a": 0,
+      "e": "Les petits crustacés et algues qu’ils mangent sont riches en pigments rouges (caroténoïdes)."
+    },
+    {
+      "d": 3,
+      "q": "Quel est l’animal le plus rapide du monde en piqué ?",
+      "c": [
+        "Le faucon pèlerin",
+        "L’aigle royal",
+        "Le martinet",
+        "Le goéland"
+      ],
+      "a": 0,
+      "e": "En piqué, il dépasse les 300 km/h pour fondre sur ses proies."
+    },
+    {
+      "d": 4,
+      "q": "De quelle couleur est le sang d’une pieuvre ?",
+      "c": [
+        "Bleu",
+        "Vert",
+        "Rouge",
+        "Jaune"
+      ],
+      "a": 0,
+      "e": "Son sang transporte l’oxygène grâce à l’hémocyanine, une molécule à base de cuivre."
+    },
+    {
+      "d": 4,
+      "q": "Quel amphibien des lacs de Mexico garde toute sa vie son allure de larve ?",
+      "c": [
+        "L’axolotl",
+        "La rainette verte",
+        "Le crapaud commun",
+        "La salamandre tachetée"
+      ],
+      "a": 0,
+      "e": "Champion de la régénération, l’axolotl peut faire repousser ses pattes et même une partie du cœur."
+    },
+    {
+      "d": 4,
+      "q": "Comment s’appelle la science qui étudie les oiseaux ?",
+      "c": [
+        "L’ornithologie",
+        "L’entomologie",
+        "L’ichtyologie",
+        "L’herpétologie"
+      ],
+      "a": 0,
+      "e": "L’entomologie étudie les insectes, l’ichtyologie les poissons, l’herpétologie les reptiles."
+    },
+    {
+      "d": 4,
+      "q": "Quel oiseau pond ses œufs dans le nid d’autres espèces ?",
+      "c": [
+        "Le coucou",
+        "Le pic vert",
+        "Le rouge-gorge",
+        "La pie"
+      ],
+      "a": 0,
+      "e": "Le jeune coucou éjecte souvent les autres œufs, puis se fait nourrir par ses parents adoptifs."
+    },
+    {
+      "d": 4,
+      "q": "Combien de paires d’ailes ont les mouches ?",
+      "c": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "a": 0,
+      "e": "La seconde paire est réduite à des balanciers qui les stabilisent en vol."
+    },
+    {
+      "d": 4,
+      "q": "Quel minuscule animal, surnommé « ourson d’eau », a survécu au vide spatial ?",
+      "c": [
+        "Le tardigrade",
+        "Le rotifère",
+        "La daphnie",
+        "Le copépode"
+      ],
+      "a": 0,
+      "e": "En 2007, des tardigrades ont survécu à un séjour dans l’espace, exposés au vide."
+    },
+    {
+      "d": 4,
+      "q": "Que contient surtout la bosse d’un dromadaire ?",
+      "c": [
+        "De la graisse",
+        "De l’eau",
+        "Du sang",
+        "Du lait"
+      ],
+      "a": 0,
+      "e": "Cette réserve de graisse lui fournit de l’énergie quand la nourriture se fait rare."
+    },
+    {
+      "d": 4,
+      "q": "Combien de vertèbres possède le cou d’une girafe ?",
+      "c": [
+        "7",
+        "14",
+        "21",
+        "3"
+      ],
+      "a": 0,
+      "e": "Autant que nous ! Chez la girafe, chaque vertèbre du cou peut mesurer plus de 25 cm."
+    },
+    {
+      "d": 4,
+      "q": "Comment appelle-t-on les animaux qui gardent une température corporelle constante ?",
+      "c": [
+        "Les homéothermes",
+        "Les poïkilothermes",
+        "Les ovipares",
+        "Les invertébrés"
+      ],
+      "a": 0,
+      "e": "Mammifères et oiseaux sont homéothermes ; les reptiles dépendent de la chaleur extérieure."
+    },
+    {
+      "d": 4,
+      "q": "Quel oiseau possède la plus grande envergure ?",
+      "c": [
+        "L’albatros hurleur",
+        "Le condor des Andes",
+        "L’aigle royal",
+        "Le grand-duc d’Europe"
+      ],
+      "a": 0,
+      "e": "Ses ailes déployées dépassent 3 m : il peut planer des heures sans battre des ailes."
+    },
+    {
+      "d": 4,
+      "q": "Quel papillon migre chaque année entre le Canada et le Mexique ?",
+      "c": [
+        "Le monarque",
+        "Le machaon",
+        "Le paon-du-jour",
+        "Le citron"
+      ],
+      "a": 0,
+      "e": "Le voyage complet aller-retour s’étale sur plusieurs générations de papillons."
+    },
+    {
+      "d": 4,
+      "q": "Quel animal possède le plus gros cerveau ?",
+      "c": [
+        "Le cachalot",
+        "L’éléphant d’Afrique",
+        "La baleine bleue",
+        "L’orque"
+      ],
+      "a": 0,
+      "e": "Le cerveau du cachalot pèse environ 8 kg, plus de cinq fois le nôtre."
+    },
+    {
+      "d": 4,
+      "q": "Que signifie le mot « hippopotame » en grec ?",
+      "c": [
+        "Cheval de rivière",
+        "Cochon d’eau",
+        "Gros ventre",
+        "Bœuf du fleuve"
+      ],
+      "a": 0,
+      "e": "Pourtant, l’hippopotame est plus proche parent des baleines que des chevaux !"
+    },
+    {
+      "d": 4,
+      "q": "Quel est le plus long serpent du monde ?",
+      "c": [
+        "Le python réticulé",
+        "L’anaconda vert",
+        "Le cobra royal",
+        "Le boa constricteur"
+      ],
+      "a": 0,
+      "e": "Le python réticulé est le plus long, mais l’anaconda vert est le plus lourd."
+    },
+    {
+      "d": 4,
+      "q": "Quel oiseau peut tourner la tête d’environ 270° ?",
+      "c": [
+        "La chouette",
+        "Le perroquet",
+        "Le pigeon",
+        "Le héron"
+      ],
+      "a": 0,
+      "e": "Ses yeux sont fixes dans leurs orbites : elle compense en tournant la tête."
+    }
+  ]
+}

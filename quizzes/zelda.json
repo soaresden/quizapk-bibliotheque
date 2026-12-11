@@ -1,0 +1,740 @@
+{
+  "format": 1,
+  "id": "zelda",
+  "title": "The Legend of Zelda",
+  "emoji": "🗡️",
+  "description": "60 questions sur toute la saga, de la NES aux derniers épisodes, sans oublier les jeux CD-i.",
+  "theme": "jungle",
+  "timeLimit": 20,
+  "levelIcons": [
+    "🌱",
+    "🛡️",
+    "🗡️",
+    "🔺"
+  ],
+  "logo": "manette",
+  "music": "auto",
+  "lang": "fr",
+  "questions": [
+    {
+      "d": 1,
+      "q": "Comment s’appelle le héros de la saga ?",
+      "c": [
+        "Link",
+        "Zelda",
+        "Ganon",
+        "Epona"
+      ],
+      "a": 0,
+      "e": "Beaucoup pensent que le héros s’appelle Zelda, mais Zelda est la princesse : le héros, c’est Link."
+    },
+    {
+      "d": 1,
+      "q": "Comment s’appelle le royaume où se déroulent la plupart des épisodes ?",
+      "c": [
+        "Hyrule",
+        "Termina",
+        "Lorule",
+        "Holodrum"
+      ],
+      "a": 0,
+      "e": "Hyrule est le cœur de la saga ; certains épisodes visitent d’autres terres comme Termina, Holodrum ou Lorule."
+    },
+    {
+      "d": 1,
+      "q": "Quel symbole sacré est formé de trois triangles d’or ?",
+      "c": [
+        "La Triforce",
+        "L’Œil Sheikah",
+        "Le Triskèle d’Hyrule",
+        "La Pierre du Temps"
+      ],
+      "a": 0,
+      "e": "La Triforce réunit la Force, la Sagesse et le Courage, laissés par les trois déesses Din, Nayru et Farore."
+    },
+    {
+      "d": 1,
+      "q": "Quelle est la monnaie d’Hyrule ?",
+      "c": [
+        "Les rubis",
+        "Les pièces d’or",
+        "Les émeraudes",
+        "Les gemmes"
+      ],
+      "a": 0,
+      "e": "La couleur d’un rubis indique sa valeur : un vert vaut 1, un bleu 5 et un rouge 20 dans la plupart des épisodes."
+    },
+    {
+      "d": 1,
+      "q": "Quel créateur de Mario a aussi imaginé Zelda ?",
+      "c": [
+        "Shigeru Miyamoto",
+        "Hideo Kojima",
+        "Masahiro Sakurai",
+        "Hironobu Sakaguchi"
+      ],
+      "a": 0,
+      "e": "Miyamoto a conçu Zelda avec Takashi Tezuka, en puisant dans ses explorations d’enfance dans la campagne près de Kyoto."
+    },
+    {
+      "d": 1,
+      "q": "Comment s’appelle la fidèle jument de Link ?",
+      "c": [
+        "Epona",
+        "Malon",
+        "Rocinante",
+        "Agro"
+      ],
+      "a": 0,
+      "e": "Dans Ocarina of Time, Link l’apprivoise au ranch Lon Lon grâce au Chant d’Epona appris auprès de Malon."
+    },
+    {
+      "d": 1,
+      "q": "Quel seigneur du mal, souvent changé en bête, est l’ennemi juré de Link ?",
+      "c": [
+        "Ganon",
+        "Bowser",
+        "Ridley",
+        "Dracula"
+      ],
+      "a": 0,
+      "e": "Ganondorf, roi des Gerudo, devient Ganon, une bête monstrueuse à tête de sanglier, quand il libère toute sa puissance."
+    },
+    {
+      "d": 1,
+      "q": "Quelle fée accompagne Link dans Ocarina of Time ?",
+      "c": [
+        "Navi",
+        "Midona",
+        "Tingle",
+        "Exelo"
+      ],
+      "a": 0,
+      "e": "Navi est célèbre pour ses appels incessants destinés à attirer l’attention de Link… et des joueurs !"
+    },
+    {
+      "d": 1,
+      "q": "En quelle année le tout premier Zelda est-il sorti au Japon ?",
+      "c": [
+        "1986",
+        "1983",
+        "1990",
+        "1992"
+      ],
+      "a": 0,
+      "e": "Sorti en février 1986 au Japon, le premier Zelda n’est arrivé en Europe qu’en 1987, sur NES."
+    },
+    {
+      "d": 1,
+      "q": "Breath of the Wild est sorti le jour du lancement de quelle console ?",
+      "c": [
+        "La Nintendo Switch",
+        "La Wii U",
+        "La Nintendo 3DS",
+        "La Wii"
+      ],
+      "a": 0,
+      "e": "Sorti le 3 mars 2017 avec la Switch, Breath of the Wild est aussi paru le même jour sur Wii U."
+    },
+    {
+      "d": 1,
+      "q": "Dans Breath of the Wild, quels petits êtres donnent une graine quand on les trouve ?",
+      "c": [
+        "Les Korogus",
+        "Les Gorons",
+        "Les Zoras",
+        "Les Kokiris"
+      ],
+      "a": 0,
+      "e": "Il y a 900 graines Korogu à dénicher ! Hestu les échange contre des emplacements d’inventaire supplémentaires."
+    },
+    {
+      "d": 1,
+      "q": "Quel peuple montagnard se nourrit de roches ?",
+      "c": [
+        "Les Gorons",
+        "Les Zoras",
+        "Les Gerudo",
+        "Les Sheikah"
+      ],
+      "a": 0,
+      "e": "Les Gorons raffolent des rochers et se roulent en boule pour se déplacer à toute vitesse."
+    },
+    {
+      "d": 1,
+      "q": "Quel animal de basse-cour se venge en escadrille si on le frappe trop ?",
+      "c": [
+        "La cocotte",
+        "Le cochon",
+        "La vache",
+        "La chèvre"
+      ],
+      "a": 0,
+      "e": "Frapper une cocotte avec insistance déclenche une nuée de volatiles furieux : un gag culte de la saga."
+    },
+    {
+      "d": 1,
+      "q": "Dans Twilight Princess, en quel animal Link se transforme-t-il ?",
+      "c": [
+        "Un loup",
+        "Un renard",
+        "Un lapin",
+        "Un faucon"
+      ],
+      "a": 0,
+      "e": "Dans le monde du Crépuscule, Link devient un loup et Midona se perche sur son dos pour le guider."
+    },
+    {
+      "d": 1,
+      "q": "Que peut-on garder en bouteille pour être sauvé quand on n’a plus de cœurs ?",
+      "c": [
+        "Une fée",
+        "Un rubis",
+        "Une cocotte",
+        "Une bombe"
+      ],
+      "a": 0,
+      "e": "Une fée en bouteille ranime Link dès qu’il tombe à court de cœurs : la meilleure assurance-vie d’Hyrule !"
+    },
+    {
+      "d": 2,
+      "q": "Quel fragment de la Triforce est associé à Link ?",
+      "c": [
+        "Le Courage",
+        "La Sagesse",
+        "La Force",
+        "L’Espoir"
+      ],
+      "a": 0,
+      "e": "La Sagesse revient à Zelda et la Force à Ganondorf : le trio de la Triforce reflète celui des héros."
+    },
+    {
+      "d": 2,
+      "q": "Dans Majora’s Mask, combien de jours avant que la lune s’écrase ?",
+      "c": [
+        "3 jours",
+        "5 jours",
+        "7 jours",
+        "10 jours"
+      ],
+      "a": 0,
+      "e": "Link doit sans cesse revenir à l’aube du premier jour grâce au Chant du Temps pour éviter la catastrophe."
+    },
+    {
+      "d": 2,
+      "q": "Dans Ocarina of Time, quelle princesse zora se dit fiancée à Link ?",
+      "c": [
+        "Ruto",
+        "Mipha",
+        "Saria",
+        "Malon"
+      ],
+      "a": 0,
+      "e": "En recevant son précieux saphir, Link s’est engagé sans le savoir : chez les Zoras, c’est une promesse de mariage !"
+    },
+    {
+      "d": 2,
+      "q": "Sous quelle identité Zelda se cache-t-elle dans Ocarina of Time ?",
+      "c": [
+        "Sheik",
+        "Tetra",
+        "Impa",
+        "Midona"
+      ],
+      "a": 0,
+      "e": "Déguisée en Sheikah, Zelda enseigne plusieurs mélodies à Link pendant les sept années de règne de Ganondorf."
+    },
+    {
+      "d": 2,
+      "q": "Dans The Wind Waker, quelle pirate se révèle être la princesse Zelda ?",
+      "c": [
+        "Tetra",
+        "Sheik",
+        "Marin",
+        "Hilda"
+      ],
+      "a": 0,
+      "e": "Tetra porte en elle un fragment de la Triforce de la Sagesse, qui trahit sa lignée royale."
+    },
+    {
+      "d": 2,
+      "q": "Comment s’appelle en VF le grand arbre qui veille sur les Kokiris ?",
+      "c": [
+        "L’Arbre Mojo",
+        "Le Grand Chêne",
+        "L’Arbre Kokiri",
+        "L’Arbre-Mère"
+      ],
+      "a": 0,
+      "e": "Le Vénérable Arbre Mojo est le tout premier donjon d’Ocarina of Time ; son nom anglais est Great Deku Tree."
+    },
+    {
+      "d": 2,
+      "q": "Quel compositeur a créé le thème principal de la série ?",
+      "c": [
+        "Koji Kondo",
+        "Nobuo Uematsu",
+        "Yoko Shimomura",
+        "Yasunori Mitsuda"
+      ],
+      "a": 0,
+      "e": "Koji Kondo a aussi composé les thèmes de Super Mario Bros. : deux des mélodies les plus célèbres du jeu vidéo."
+    },
+    {
+      "d": 2,
+      "q": "Combien d’années Link a-t-il dormi au début de Breath of the Wild ?",
+      "c": [
+        "100 ans",
+        "10 ans",
+        "7 ans",
+        "1 000 ans"
+      ],
+      "a": 0,
+      "e": "Grièvement blessé face aux forces de Ganon, Link a été plongé dans un sommeil réparateur pendant un siècle."
+    },
+    {
+      "d": 2,
+      "q": "Sur quelle île mystérieuse Link échoue-t-il dans Link’s Awakening ?",
+      "c": [
+        "Cocolint",
+        "Celestbourg",
+        "Termina",
+        "Koridai"
+      ],
+      "a": 0,
+      "e": "Pour quitter Cocolint, Link doit réveiller le Poisson-Rêve, endormi dans un œuf au sommet de la montagne."
+    },
+    {
+      "d": 2,
+      "q": "Dans A Link Between Worlds, quel royaume parallèle Link découvre-t-il ?",
+      "c": [
+        "Lorule",
+        "Termina",
+        "Holodrum",
+        "Labrynna"
+      ],
+      "a": 0,
+      "e": "Lorule est le reflet sombre d’Hyrule : ses habitants y ont détruit leur propre Triforce, précipitant son déclin."
+    },
+    {
+      "d": 2,
+      "q": "Quelle créature du Crépuscule accompagne Link dans Twilight Princess ?",
+      "c": [
+        "Midona",
+        "Navi",
+        "Fay",
+        "Exelo"
+      ],
+      "a": 0,
+      "e": "Sous ses airs de diablotin moqueur, Midona est la souveraine légitime du royaume du Crépuscule."
+    },
+    {
+      "d": 2,
+      "q": "Quelle mélodie d’Ocarina of Time permet d’appeler sa jument ?",
+      "c": [
+        "Le Chant d’Epona",
+        "Le Chant de Saria",
+        "La Berceuse de Zelda",
+        "Le Chant du Soleil"
+      ],
+      "a": 0,
+      "e": "Malon le fredonne au ranch Lon Lon : le jouer à l’ocarina fait accourir Epona dans les plaines d’Hyrule."
+    },
+    {
+      "d": 2,
+      "q": "Dans Spirit Tracks, quel moyen de transport Link conduit-il ?",
+      "c": [
+        "Un train",
+        "Un bateau",
+        "Un dirigeable",
+        "Un char à bœufs"
+      ],
+      "a": 0,
+      "e": "Link y est apprenti conducteur de train ; l’esprit de Zelda l’accompagne pour restaurer les voies sacrées."
+    },
+    {
+      "d": 2,
+      "q": "Dans Echoes of Wisdom (2024), qui est le personnage jouable principal ?",
+      "c": [
+        "Zelda",
+        "Link",
+        "Impa",
+        "Ganondorf"
+      ],
+      "a": 0,
+      "e": "C’est le premier épisode principal où l’on incarne Zelda : elle crée des échos d’objets et de monstres."
+    },
+    {
+      "d": 2,
+      "q": "Sur quelle console sont sortis trois Zelda non conçus par Nintendo en 1993-1994 ?",
+      "c": [
+        "Le Philips CD-i",
+        "Le Mega-CD",
+        "La 3DO",
+        "La Jaguar"
+      ],
+      "a": 0,
+      "e": "Faces of Evil, Wand of Gamelon et Zelda’s Adventure sont nés d’un accord entre Nintendo et Philips."
+    },
+    {
+      "d": 3,
+      "q": "Quelle déesse d’Hyrule est associée au courage ?",
+      "c": [
+        "Farore",
+        "Din",
+        "Nayru",
+        "Hylia"
+      ],
+      "a": 0,
+      "e": "Din a façonné la terre (Force), Nayru a créé les lois (Sagesse) et Farore a donné naissance à la vie (Courage)."
+    },
+    {
+      "d": 3,
+      "q": "Quel sorcier sème le trouble au début de A Link to the Past ?",
+      "c": [
+        "Agahnim",
+        "Vaati",
+        "Ghirahim",
+        "Yuga"
+      ],
+      "a": 0,
+      "e": "Agahnim envoie les descendantes des sept sages dans le Monde des Ténèbres pour briser le sceau de Ganon."
+    },
+    {
+      "d": 3,
+      "q": "Quel est le dernier adversaire de Zelda II: The Adventure of Link ?",
+      "c": [
+        "L’Ombre de Link",
+        "Ganon",
+        "Vaati",
+        "Agahnim"
+      ],
+      "a": 0,
+      "e": "Dans Zelda II, Ganon n’apparaît qu’à l’écran de game over : le boss final est le double ténébreux de Link."
+    },
+    {
+      "d": 3,
+      "q": "Quel sorcier est l’ennemi principal de The Minish Cap et de Four Swords ?",
+      "c": [
+        "Vaati",
+        "Agahnim",
+        "Ghirahim",
+        "Onox"
+      ],
+      "a": 0,
+      "e": "Ancien apprenti minish, Vaati a été corrompu par sa soif de pouvoir et sa fascination pour le mal."
+    },
+    {
+      "d": 3,
+      "q": "Quel accessoire N64 était obligatoire pour jouer à Majora’s Mask ?",
+      "c": [
+        "L’Expansion Pak",
+        "Le Rumble Pak",
+        "Le 64DD",
+        "Le Transfer Pak"
+      ],
+      "a": 0,
+      "e": "L’Expansion Pak doublait la mémoire vive de la Nintendo 64, qui passait de 4 à 8 Mo."
+    },
+    {
+      "d": 3,
+      "q": "Quel accessoire Wii était obligatoire pour Skyward Sword ?",
+      "c": [
+        "Le Wii MotionPlus",
+        "La Wii Balance Board",
+        "Le Wii Zapper",
+        "Le Wii Wheel"
+      ],
+      "a": 0,
+      "e": "Le MotionPlus permettait à Link de reproduire l’angle exact des coups d’épée du joueur."
+    },
+    {
+      "d": 3,
+      "q": "Qui a réalisé The Wind Waker ?",
+      "c": [
+        "Eiji Aonuma",
+        "Shigeru Miyamoto",
+        "Hidemaro Fujibayashi",
+        "Satoru Iwata"
+      ],
+      "a": 0,
+      "e": "Eiji Aonuma a ensuite réalisé Twilight Princess, avant de devenir le producteur attitré de la série."
+    },
+    {
+      "d": 3,
+      "q": "D’où vient le prénom de la princesse Zelda ?",
+      "c": [
+        "De Zelda Fitzgerald",
+        "De Zelda Williams",
+        "D’une reine de Hongrie",
+        "D’un roman de Tolkien"
+      ],
+      "a": 0,
+      "e": "Miyamoto a emprunté le nom à Zelda Fitzgerald, épouse de l’écrivain. Zelda Williams, elle, doit son prénom au jeu !"
+    },
+    {
+      "d": 3,
+      "q": "Sur quel support le premier Zelda est-il sorti au Japon ?",
+      "c": [
+        "Le Famicom Disk System",
+        "La cartouche Famicom",
+        "Le Satellaview",
+        "Le Game & Watch"
+      ],
+      "a": 0,
+      "e": "Les disquettes du Disk System permettaient de sauvegarder ; en Occident, une pile dans la cartouche dorée a pris le relais."
+    },
+    {
+      "d": 3,
+      "q": "Dans Breath of the Wild, quelle Créature divine est pilotée par Mipha ?",
+      "c": [
+        "Vah Ruta",
+        "Vah Rudania",
+        "Vah Medoh",
+        "Vah Naboris"
+      ],
+      "a": 0,
+      "e": "Vah Ruta, l’éléphant mécanique, revient à Mipha ; Daruk a Vah Rudania, Revali Vah Medoh et Urbosa Vah Naboris."
+    },
+    {
+      "d": 3,
+      "q": "Après quel épisode la chronologie officielle se divise-t-elle en trois ?",
+      "c": [
+        "Ocarina of Time",
+        "A Link to the Past",
+        "Skyward Sword",
+        "Majora’s Mask"
+      ],
+      "a": 0,
+      "e": "Révélée dans Hyrule Historia en 2011 : victoire du héros (enfant ou adulte) ou défaite de Link face à Ganon."
+    },
+    {
+      "d": 3,
+      "q": "Selon la légende des Gerudo, à quelle fréquence naît un garçon ?",
+      "c": [
+        "Tous les 100 ans",
+        "Tous les 10 ans",
+        "Tous les 1 000 ans",
+        "Jamais"
+      ],
+      "a": 0,
+      "e": "Ce garçon est destiné à devenir roi des Gerudo : c’est ainsi que Ganondorf a pris la tête de son peuple."
+    },
+    {
+      "d": 3,
+      "q": "Quelle mélodie d’Ocarina of Time fait passer du jour à la nuit ?",
+      "c": [
+        "Le Chant du Soleil",
+        "Le Chant du Temps",
+        "Le Chant des Tempêtes",
+        "Le Menuet des Bois"
+      ],
+      "a": 0,
+      "e": "On l’apprend dans la tombe de la famille royale ; elle paralyse aussi certains morts-vivants !"
+    },
+    {
+      "d": 3,
+      "q": "Cadence of Hyrule est un crossover avec quel jeu indépendant ?",
+      "c": [
+        "Crypt of the NecroDancer",
+        "Shovel Knight",
+        "Hollow Knight",
+        "Undertale"
+      ],
+      "a": 0,
+      "e": "Développé par Brace Yourself Games et sorti en 2019, il demande de se déplacer et d’attaquer en rythme."
+    },
+    {
+      "d": 3,
+      "q": "Quel éditeur, partenaire de Nintendo, a développé The Minish Cap ?",
+      "c": [
+        "Capcom",
+        "Koei Tecmo",
+        "Grezzo",
+        "Retro Studios"
+      ],
+      "a": 0,
+      "e": "Capcom, via son studio Flagship, avait déjà conçu Oracle of Seasons et Oracle of Ages sur Game Boy Color."
+    },
+    {
+      "d": 4,
+      "q": "Via quel service satellite de la Super Famicom BS Zelda a-t-il été diffusé ?",
+      "c": [
+        "Le Satellaview",
+        "Le Famicom Disk System",
+        "Le Nintendo 64DD",
+        "Le Super Game Boy"
+      ],
+      "a": 0,
+      "e": "BS Zelda était diffusé à heures fixes au Japon : on jouait en direct, avec une narration audio en temps réel."
+    },
+    {
+      "d": 4,
+      "q": "Sous quel nom la version remaniée d’Ocarina of Time est-elle sortie sur GameCube ?",
+      "c": [
+        "Master Quest",
+        "Ura Quest",
+        "Second Quest",
+        "Hero Mode"
+      ],
+      "a": 0,
+      "e": "Master Quest reprend des donjons réarrangés, issus du projet « Ura Zelda » prévu à l’origine pour le 64DD."
+    },
+    {
+      "d": 4,
+      "q": "Quel était le nom de travail de Majora’s Mask pendant son développement ?",
+      "c": [
+        "Zelda Gaiden",
+        "Ura Zelda",
+        "Zelda 64 Moon",
+        "Project Termina"
+      ],
+      "a": 0,
+      "e": "« Gaiden » signifie « histoire parallèle » : le jeu a été bouclé en environ un an en réutilisant le moteur d’OoT."
+    },
+    {
+      "d": 4,
+      "q": "Les noms des sages d’OoT (Rauru, Ruto, Saria…) viennent des villes de quel jeu ?",
+      "c": [
+        "Zelda II",
+        "A Link to the Past",
+        "Link’s Awakening",
+        "The Legend of Zelda"
+      ],
+      "a": 0,
+      "e": "Les villes de Zelda II portent les noms Rauru, Ruto, Saria, Mido, Nabooru, Darunia et Kasuto."
+    },
+    {
+      "d": 4,
+      "q": "Dans le premier Zelda, en combien de fragments la Triforce de la Sagesse est-elle divisée ?",
+      "c": [
+        "8",
+        "3",
+        "6",
+        "12"
+      ],
+      "a": 0,
+      "e": "Zelda l’a brisée en huit morceaux cachés dans les donjons pour la soustraire à Ganon."
+    },
+    {
+      "d": 4,
+      "q": "Dans Oracle of Seasons, comment s’appelle l’oracle des saisons ?",
+      "c": [
+        "Din",
+        "Nayru",
+        "Farore",
+        "Impa"
+      ],
+      "a": 0,
+      "e": "Din est une danseuse ; dans Oracle of Ages, l’oracle du temps est Nayru, et Farore apparaît dans les deux jeux."
+    },
+    {
+      "d": 4,
+      "q": "Quel général enlève l’oracle dans Oracle of Seasons ?",
+      "c": [
+        "Onox",
+        "Veran",
+        "Agahnim",
+        "Vaati"
+      ],
+      "a": 0,
+      "e": "Onox sème le chaos dans les saisons de Holodrum ; Veran, elle, est l’ennemie d’Oracle of Ages."
+    },
+    {
+      "d": 4,
+      "q": "Dans A Link Between Worlds, quel marchand loue ses objets à Link ?",
+      "c": [
+        "Ravio",
+        "Beedle",
+        "Tingle",
+        "Linebeck"
+      ],
+      "a": 0,
+      "e": "Ravio s’installe chez Link et loue ses objets ; si Link tombe au combat, un oiseau les récupère aussitôt."
+    },
+    {
+      "d": 4,
+      "q": "Dans Tears of the Kingdom, qui est le premier roi d’Hyrule ?",
+      "c": [
+        "Rauru",
+        "Daphnès",
+        "Harkinian",
+        "Gustaf"
+      ],
+      "a": 0,
+      "e": "Rauru, un Zonaï, a fondé le royaume d’Hyrule aux côtés de la reine Sonia, une Hylienne."
+    },
+    {
+      "d": 4,
+      "q": "Combien de sanctuaires compte Tears of the Kingdom ?",
+      "c": [
+        "152",
+        "120",
+        "136",
+        "100"
+      ],
+      "a": 0,
+      "e": "Breath of the Wild en comptait 120 dans le jeu de base ; sa suite en propose 32 de plus."
+    },
+    {
+      "d": 4,
+      "q": "Dans Link: The Faces of Evil, sur quelle île Link affronte-t-il Ganon ?",
+      "c": [
+        "Koridai",
+        "Gamelon",
+        "Cocolint",
+        "Tolemac"
+      ],
+      "a": 0,
+      "e": "Le magicien Gwonam emmène Link sur Koridai à bord de son tapis volant pour vaincre Ganon."
+    },
+    {
+      "d": 4,
+      "q": "Dans Zelda’s Adventure sur CD-i, quel royaume Zelda doit-elle sauver ?",
+      "c": [
+        "Tolemac",
+        "Koridai",
+        "Gamelon",
+        "Holodrum"
+      ],
+      "a": 0,
+      "e": "Tolemac, c’est « Camelot » à l’envers ! Le jeu, vu de dessus, utilise des acteurs filmés."
+    },
+    {
+      "d": 4,
+      "q": "Quel studio a développé Faces of Evil et Wand of Gamelon sur CD-i ?",
+      "c": [
+        "Animation Magic",
+        "Viridis",
+        "Capcom",
+        "Grezzo"
+      ],
+      "a": 0,
+      "e": "Leurs cinématiques animées sont devenues des mèmes ; Zelda’s Adventure, lui, a été conçu par Viridis."
+    },
+    {
+      "d": 4,
+      "q": "Qui a réalisé Link’s Awakening sur Game Boy ?",
+      "c": [
+        "Takashi Tezuka",
+        "Eiji Aonuma",
+        "Koji Kondo",
+        "Hidemaro Fujibayashi"
+      ],
+      "a": 0,
+      "e": "Co-créateur du premier Zelda, Tezuka s’est inspiré de la série Twin Peaks pour les habitants étranges de Cocolint."
+    },
+    {
+      "d": 4,
+      "q": "Dans la version Wii de Twilight Princess, de quelle main Link se bat-il ?",
+      "c": [
+        "La main droite",
+        "La main gauche",
+        "Les deux mains",
+        "Ça dépend du joueur"
+      ],
+      "a": 0,
+      "e": "Toute la version Wii est inversée en miroir pour coller au geste du joueur droitier ; Link est gaucher sur GameCube."
+    }
+  ]
+}
